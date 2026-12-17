@@ -22,6 +22,35 @@ It's free and open source, and it runs on your own Claude plan through Claude Co
   <br><sub>Real recording, sped up about 4×: "Draw an analog clock: a circle, tick marks, the numbers and two hands."</sub>
 </p>
 
+## A look inside
+
+The bar shows up over whatever you're doing, with your buddy (you give it a name) telling you what it's up to:
+
+<p align="center">
+  <img src="docs/bar.png" alt="The Skyglow bar over Illustrator, thinking about a voice command" width="70%">
+</p>
+
+The app keeps everything in one small window: your plan, what you asked, what it learned, your skills.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/app-home.png" alt="Home: buddy ready, type box, Claude plan left, recent commands"></td>
+    <td width="50%"><img src="docs/app-history.png" alt="History: every command with its result and tokens"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Home</b> · how much of your Claude plan is left, at a glance</sub></td>
+    <td align="center"><sub><b>History</b> · text only, with the tokens each command used</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/app-learn.png" alt="Learn: watch me work, learn from a video, saved lessons"></td>
+    <td width="50%"><img src="docs/app-skills.png" alt="Skills: your Claude Code skills with on/off switches"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Learn</b> · teach it by doing, or with a video</sub></td>
+    <td align="center"><sub><b>Skills</b> · the skills you already have in Claude Code</sub></td>
+  </tr>
+</table>
+
 ## What you can say
 
 | You say | Skyglow |
