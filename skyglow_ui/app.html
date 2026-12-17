@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Skyglow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ui/app.css">
+</head><body>
+<div class="win" id="win">
+  <aside class="side">
+    <div class="brand"><div class="cy" data-st="pronto" data-bg="#EEE9E1"></div><b>Skyglow</b></div>
+    <nav class="nav" id="nav"><div class="ind" id="ind"></div></nav>
+    <div class="sideplan" id="sideplan" hidden><span id="spTxt">Piano</span><div class="track"><i id="spBar"></i></div></div>
+    <div class="status off" id="status"><i></i><span>Mi accendo…</span></div>
+  </aside>
+  <main class="main" id="main">
+    <section class="page on" id="p-home"><div class="stag">
+      <div class="hero"><div class="cy" data-st="pronto" id="homeCy"></div><div><h2 id="homeTitle">Pronto.</h2><p>Premi <span class="kbd k">F9</span> e parla. Ripremi quando hai finito.</p></div></div>
+      <form class="field" id="ask"><input id="askIn" placeholder="Oppure scrivilo qui…" autocomplete="off"><button class="send" id="sendBtn" disabled aria-label="Invia"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke="#F6F3EE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
+      <div class="row" style="display:flex;align-items:center;gap:10px;margin:-14px 0 28px;font-size:13px;color:var(--color-mute)">Velocità <div class="seg" data-seg data-key="speed"><span class="th"></span><button data-v="normale">Normale</button><button data-v="turbo">Turbo</button></div></div>
+      <div class="plan" id="plan" hidden>
+        <div class="top"><span class="big" id="plFive">—</span><small id="plFiveTxt">del tuo piano Claude per le prossime 5 ore</small></div>
+        <div class="track"><i id="plBar"></i></div>
+        <div class="foot" id="plFoot"></div>
+      </div>
+      <h3>Poco fa</h3>
+      <div class="list" id="recent"></div>
+    </div></section>
+
+    <section class="page" id="p-work"><div class="stag">
+      <div class="head"><div class="cy" data-st="pensa" id="workCy"></div><div style="flex:1;min-width:0"><h2 id="workTitle">Ci penso</h2><p class="sub" style="margin:0" id="workSub">Preparo i passi…</p></div><button class="btn ghost" id="stopBtn">Fermo</button></div>
+      <small style="color:var(--color-mute);font-size:13px">Hai detto</small>
+      <p class="said" id="said"></p>
+      <ul class="steps" id="steps"></ul>
+      <div class="answer" id="answer"></div>
+      <div class="confirm" id="confirm"><div class="cy" data-st="aspetta" data-bg="#FFE9D9"></div><div><b id="confQ"></b><small>Prima di mandare messaggi, cancellare o pagare chiedo sempre.</small><div class="keys"><button id="yes" class="k">Ctrl destro</button>sì <button id="no" style="margin-left:10px">Esc</button>no</div></div></div>
+    </div></section>
+
+    <section class="page" id="p-cron"><div class="stag">
+      <h2>Cronologia</h2><p class="sub">Tutto quello che gli hai chiesto. Solo il testo: niente foto dello schermo, niente audio.</p>
+      <input class="search" id="search" placeholder="Cerca in quello che hai chiesto…">
+      <div class="hist" id="hist"></div>
+    </div></section>
+
+    <section class="page" id="p-impara"><div class="stag">
+      <div class="head"><div class="cy" data-st="impara"></div><div><h2>Impara</h2><p class="sub" style="margin:0">Più lo usi, più diventa bravo. Insegnagli tu.</p></div></div>
+      <div class="cards"><div class="card"><h3>Guardami lavorare</h3><p>Fai tu una cosa: lui guarda e se la ricorda. Non registra quello che scrivi.</p><button class="btn" id="watchBtn">Inizia</button></div>
+      <div class="card"><h3>Impara da un video</h3><p>Lo guarda e prende appunti.</p><input id="vidUrl" placeholder="Incolla un link YouTube o Reel"><button class="btn" id="vidBtn" style="margin-top:10px">Impara</button></div></div>
+      <div class="tabs" data-tabs id="ltabs"><button aria-selected="true" data-t="lessons">Lezioni</button><button aria-selected="false" data-t="notes">Note</button><span class="bar"></span></div>
+      <div id="lessons"></div>
+    </div></section>
+
+    <section class="page" id="p-skill"><div class="stag">
+      <h2>Skill</h2><p class="sub">Le skill del tuo Claude Code. Spegni quelle che non ti servono.</p>
+      <div class="setrow" style="margin-bottom:12px"><div class="tx"><b>Come si attiva una skill</b><small>Di' il suo nome nel comando, in qualsiasi lingua. Esempio: “Usa la skill pdf e riassumimi questo file”.</small></div></div>
+      <div id="skills"></div>
+      <div class="setrow" style="margin-top:12px"><div class="tx"><b>Aggiungi le tue skill</b><small>Sono nella cartella delle skill di Claude Code: una cartella per skill, con dentro SKILL.md. Valgono sia per Claude Code sia per Skyglow.</small></div><button class="btn ghost" id="skFolder">Apri la cartella</button><button class="btn ghost" id="skReload">Aggiorna</button></div>
+    </div></section>
+
+    <section class="page" id="p-coll"><div class="stag">
+      <h2>Collegamenti</h2><p class="sub">I collegamenti del tuo Claude Code, con il loro stato vero. Per aggiungerne uno, collegalo in Claude, nei Connettori.</p>
+      <div id="conns"></div>
+      <h3 style="margin-top:28px">Le tue sessioni di Claude Code</h3>
+      <p class="sub" style="margin:0 0 8px">Le ultime, dalla più recente. “Riapri” la apre in un terminale dove l’avevi lasciata.</p>
+      <div id="sessions"></div>
+    </div></section>
+
+    <section class="page" id="p-voce"><div class="stag">
+      <div class="head"><div class="cy" data-st="ascolto"></div><div><h2>Voce</h2><p class="sub" style="margin:0">Come ti risponde ad alta voce.</p></div></div>
+      <div class="setrow"><div class="tx"><b>Quando parla</b><small>“Risponde” = solo quando ti risponde o ti fa una domanda.</small></div><div class="seg" data-seg data-key="speak"><span class="th"></span><button data-v="answers">Risponde</button><button data-v="all">Sempre</button><button data-v="off">Mai</button></div></div>
+      <div class="setrow"><div class="tx"><b>Da dove viene la voce</b><small>Quella del PC funziona sempre, anche senza internet. ElevenLabs è più naturale e usa il tuo account.</small></div><div class="seg" data-seg data-key="tts_engine"><span class="th"></span><button data-v="pc">Del PC</button><button data-v="elevenlabs">ElevenLabs</button></div></div>
+      <div id="elBox" hidden>
+        <h3 style="margin-top:22px">ElevenLabs</h3>
+        <div class="setrow"><div class="tx"><b>La tua chiave</b><small id="elKeyInfo">La trovi su elevenlabs.io, in Developers → API Keys. Resta solo su questo PC.</small></div><input class="namein" id="elKey" type="password" placeholder="Incolla la chiave" autocomplete="off" style="width:200px"><button class="btn ghost" id="elSave">Salva</button></div>
+        <div id="elVoices"></div>
+      </div>
+      <div id="pcBox">
+        <h3 style="margin-top:22px">Voci sul tuo PC</h3>
+        <div id="voices"></div>
+      </div>
+    </div></section>
+
+    <section class="page" id="p-set"><div class="stag">
+      <h2>Impostazioni</h2>
+      <div class="grp">PARLARE</div>
+      <div class="setrow"><div class="tx"><b>Tasto per parlare</b><small>Premi una volta e ti ascolta. Ripremi e smette. Tienilo premuto per parlare finché lo tieni.</small></div><span class="kbd k" id="keyLbl">F9</span><button class="btn ghost" id="changeKey">Cambia</button></div>
+      <div class="setrow"><div class="tx"><b>Come ti ascolta</b><small>“Premi il tasto” = un comando alla volta. “Sempre” = premi una volta e ti ascolta di continuo, finché non lo ripremi.</small></div><div class="seg" data-seg data-key="listen_mode"><span class="th"></span><button data-v="press">Premi il tasto</button><button data-v="always">Sempre</button></div></div>
+      <div class="setrow"><div class="tx"><b>Come lo chiami</b><small>Il nome del ciclope.</small></div><input class="namein" id="setName" maxlength="14"></div>
+      <div class="setrow"><div class="tx"><b>Microfono</b><small>Quello che usa per sentirti.</small></div><select class="namein" id="setMic" style="width:220px"></select></div>
+      <div class="setrow"><div class="tx"><b>Lingua</b><small>La lingua dell'app, delle risposte e della voce.</small></div><select class="namein" id="setLang" style="width:160px"></select></div>
+      <div class="setrow"><div class="tx"><b>Velocità</b><small>Turbo per le cose semplici (più veloce), Normale per i lavori di precisione.</small></div><div class="seg" data-seg data-key="speed"><span class="th"></span><button data-v="normale">Normale</button><button data-v="turbo">Turbo</button></div></div>
+      <div class="grp">SICUREZZA</div>
+      <div class="setrow"><div class="tx"><b>Chiede prima di</b><small>Mandare messaggi, cancellare, pagare, chiudere senza salvare. Esc due volte ferma tutto.</small></div><span class="chip">Sempre attivo</span></div>
+      <div class="setrow"><div class="tx"><b>Protezione dai testi ingannevoli</b><small>Se una pagina o un messaggio gli dà ordini, non li esegue: si ferma e chiede a te.</small></div><span class="chip">Sempre attiva</span></div>
+      <div class="grp">LA BARRA SULLO SCHERMO</div>
+      <div class="posgrid" id="posgrid"></div>
+      <div class="setrow"><div class="tx"><b>Grandezza del ciclope</b></div><div class="seg" data-seg data-key="bar_size" data-num><span class="th"></span><button data-v="48">Piccolo</button><button data-v="64">Medio</button><button data-v="80">Grande</button></div></div>
+      <div class="setrow"><div class="tx"><b>Quando finisce un lavoro</b><small>Sotto la freccia compare “Fatto”, oppure lo dice.</small></div><div class="seg" data-seg data-key="finish"><span class="th"></span><button data-v="txt">Scritta</button><button data-v="voice">Voce</button><button data-v="both">Tutte e due</button></div></div>
+      <div class="grp">ALTRO</div>
+      <div class="setrow"><div class="tx"><b>Primo avvio</b><small>Rivedi la presentazione e cambia nome o tasto.</small></div><button class="btn ghost" id="replay">Rivedi</button></div>
+      <div class="setrow"><div class="tx"><b>Spegni Skyglow</b><small>Si chiude tutto. Per riaccenderlo usa Skyglow sul desktop.</small></div><button class="btn ghost" id="quitBtn">Spegni</button></div>
+    </div></section>
+  </main>
+  <div class="toast" id="toast"></div>
+  <div class="ob hide" id="ob"><div class="obtop"><button class="obback" id="obBack">← Indietro</button><div class="dots" id="dots"></div><span style="width:80px"></span></div><div class="obstage" id="obStage"></div></div>
+</div>
+<script src="/ui/lang.js"></script>
+<script src="/ui/i18n.js"></script>
+<script src="/ui/engine.js"></script>
+<script>
+translateDom(document.body);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const api=(p,data)=>fetch('/api/'+p,data===undefined?{}:{method:'POST',headers:{'X-Skyglow':'1'},body:JSON.stringify(data)}).then(r=>r.json()).catch(()=>null);
+const setv=(key,value)=>api('set',{key,value});
+let S={name:'Iri',hotkey_label:'F9'},busy=false,job=null,confirmOpen=false;
+
+// ---- living ciclopi ----
+const t0=performance.now();
+(function loop(now){document.querySelectorAll('.cy').forEach(el=>{if(!el.offsetParent)return;let svg=CY.render(CY.byId(el.dataset.st),reduce?0:now-t0);if(el.dataset.bg)svg=svg.replaceAll('#F6F3EE',el.dataset.bg);el.innerHTML=svg;});requestAnimationFrame(loop);})(t0);
+
+// ---- nav ----
+const PAGES=[['home','Home'],['cron','Cronologia'],['impara','Impara'],['skill','Skill'],['coll','Collegamenti'],['voce','Voce'],['set','Impostazioni']];
+const nav=$('nav'),ind=$('ind');let cur='home';
+PAGES.forEach(([id,n])=>{const b=document.createElement('button');b.textContent=T(n);b.dataset.p=id;b.onclick=()=>go(id==='home'&&busy?'work':id);nav.appendChild(b);});
+function go(id){cur=id;document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+id));
+  const navId=id==='work'?'home':id;const i=PAGES.findIndex(p=>p[0]===navId);ind.style.transform=`translateY(${i*38}px)`;
+  nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.p===navId?'page':'false'));
+  $('main').scrollTop=0;
+  ({cron:loadHistory,impara:loadLessons,skill:loadSkills,coll:loadConns,home:loadRecent,voce:()=>showEngine(true)})[id]?.();
+  requestAnimationFrame(syncAll);}
+
+// ---- segmented / tabs ----
+function syncSeg(seg){const on=seg.querySelector('[aria-pressed="true"]');const th=seg.querySelector('.th');if(!on||!on.offsetWidth)return;th.style.width=on.offsetWidth+'px';th.style.transform=`translateX(${on.offsetLeft-3}px)`;}
+function pick(seg,v){seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v===String(v))));syncSeg(seg);}
+document.querySelectorAll('#main [data-seg]').forEach(seg=>seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{pick(seg,b.dataset.v);setv(seg.dataset.key,seg.dataset.num!==undefined?+b.dataset.v:b.dataset.v);}));
+function syncTabs(t){const on=t.querySelector('[aria-selected="true"]');const bar=t.querySelector('.bar');if(!on||!on.offsetWidth)return;bar.style.width=on.offsetWidth+'px';bar.style.transform=`translateX(${on.offsetLeft}px)`;}
+let ltab='lessons';
+$('ltabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('ltabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));ltab=b.dataset.t;syncTabs($('ltabs'));loadLessons();});
+function syncAll(){document.querySelectorAll('[data-seg]').forEach(syncSeg);document.querySelectorAll('[data-tabs]').forEach(syncTabs);}
+
+// ---- toast ----
+let tt;function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2400);}
+
+// ---- time helpers ----
+function ago(ts){const s=(Date.now()/1000-ts);if(s<90)return T('ora');if(s<3600)return T('{0} min',Math.round(s/60));if(s<86400)return T('{0} h',Math.round(s/3600));return T('{0} g',Math.round(s/86400));}
+function hhmm(ts){const d=new Date(ts*1000);return d.toLocaleTimeString(LOCALE(),{hour:'2-digit',minute:'2-digit'});}
+function dayLabel(ts){const d=new Date(ts*1000),n=new Date();const k=x=>x.toDateString();if(k(d)===k(n))return T('OGGI');const y=new Date(n-864e5);if(k(d)===k(y))return T('IERI');return d.toLocaleDateString(LOCALE(),{day:'numeric',month:'long'}).toUpperCase();}
+const CHIP={fatto:['',T('Fatto')],errore:['ora',T('Non riuscito')],fermato:['grey',T('Fermato')]};
+
+// ---- plan left (from Claude Code itself) + tokens ----
+let U={};
+const dsep=LANG==='en'?'.':',',fmtTok=n=>n>=1e6?T('{0} mln',(n/1e6).toFixed(1).replace('.',dsep)):n>=1000?(n/1000).toFixed(n>=1e4?0:1).replace('.',dsep)+'k':String(n||0);
+function untilTxt(ts){if(!ts)return'';const s=ts-Date.now()/1000;if(s<=0)return T('si azzera adesso');const tm=Math.round(s/60),h=Math.floor(tm/60),m=tm%60;return T('si azzera tra {0}',h?h+' h '+m+' min':m+' min');}
+function dayTxt(ts){if(!ts)return'';const d=new Date(ts*1000);return T('{0} alle {1}',d.toLocaleDateString(LOCALE(),{weekday:'long'}),d.toLocaleTimeString(LOCALE(),{hour:'2-digit',minute:'2-digit'}));}
+function drawPlan(){const f=U.five_hour,w=U.seven_day;if(!f&&!w)return;
+  const left5=f?Math.max(0,Math.round(100-f.used*100)):null,leftW=w?Math.max(0,Math.round(100-w.used*100)):null;
+  $('plan').hidden=false;$('sideplan').hidden=false;
+  $('plFive').textContent=left5!=null?left5+'%':'—';
+  $('plFiveTxt').textContent=T('ti resta del piano Claude per queste 5 ore')+' · '+untilTxt(f&&f.resets);
+  $('plBar').style.transform=`scaleX(${(left5??0)/100})`;$('plan').classList.toggle('low',left5!=null&&left5<20);
+  $('plFoot').innerHTML=T('Questa settimana ti resta <b>{0}%</b>',leftW??'—')+(w&&w.resets?' · '+T('si azzera {0}',esc(dayTxt(w.resets))):'')+' · '+T('Oggi Skyglow ha usato <b>{0}</b> token',fmtTok((U.day===new Date().toLocaleDateString('sv')?(U.day_in||0)+(U.day_out||0):0)));
+  $('spTxt').textContent=T('Piano: {0}% (5 ore)',left5??'—');$('spBar').style.transform=`scaleX(${(left5??0)/100})`;}
+setInterval(drawPlan,30000);
+api('usage').then(u=>{if(u){U=u;drawPlan();}});
+const tokTxt=j=>(j.tok_in||j.tok_out)?`<span class="tok">${T('{0} token',fmtTok((j.tok_in||0)+(j.tok_out||0)))}</span>`:'';
+
+// ---- home / history ----
+async function loadRecent(){const h=await api('history')||[];const r=$('recent');
+  r.innerHTML=h.length?h.slice(0,4).map(j=>`<div><span>${j.status==='fatto'&&j.result&&j.result.length>12?esc(j.result):'“'+esc(j.said)+'” · '+(CHIP[j.status]||CHIP.fatto)[1].toLowerCase()}${tokTxt(j)}</span><small>${ago(j.t)}</small></div>`).join(''):`<div class="empty">${T('Ancora niente. Premi il tuo tasto e chiedigli qualcosa.')}</div>`;}
+async function loadHistory(){const h=await api('history')||[];let html='',last='';
+  for(const j of h){const d=dayLabel(j.t);if(d!==last){html+=`<div class="day">${d}</div>`;last=d;}const c=CHIP[j.status]||CHIP.fatto;
+    html+=`<div><time>${hhmm(j.t)}</time><div class="tx"><b>“${esc(j.said)}”</b><small>${esc(j.result||'')}${tokTxt(j)}</small></div><span class="chip ${c[0]}">${c[1]}</span></div>`;}
+  $('hist').innerHTML=html||`<div class="empty">${T('Qui trovi tutto quello che gli chiedi.')}</div>`;filterHist();}
+function filterHist(){const q=$('search').value.toLowerCase();document.querySelectorAll('#hist>div:not(.day):not(.empty)').forEach(r=>r.classList.toggle('gone',!!q&&!r.textContent.toLowerCase().includes(q)));}
+$('search').oninput=filterHist;
+
+// ---- ask by text ----
+const askIn=$('askIn'),sendBtn=$('sendBtn');
+askIn.oninput=()=>sendBtn.disabled=!askIn.value.trim();
+$('ask').onsubmit=e=>{e.preventDefault();const q=askIn.value.trim();if(!q)return;askIn.value='';sendBtn.disabled=true;api('text',{text:q});};
+
+// ---- live job view ----
+const CHECK='<svg width="10" height="10" viewBox="0 0 10 10"><path d="M1.8 5.2 4 7.3 8.4 2.7" stroke="#F6F3EE" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function startJob(said){busy=true;job={said,steps:[]};$('said').textContent='“'+said+'”';$('steps').innerHTML='';$('answer').className='answer';$('answer').textContent='';
+  $('confirm').classList.remove('show');setWork('pensa',T('Ci penso'),T('Preparo i passi…'));$('stopBtn').hidden=false;go('work');}
+function setWork(st,title,sub){$('workCy').dataset.st=st;$('homeCy').dataset.st=st;$('workTitle').textContent=title;if(sub!==undefined)$('workSub').textContent=sub;}
+function addStep(txt){if(!job||!txt||job.steps.at(-1)===txt)return;job.steps.push(txt);const ul=$('steps');
+  ul.querySelectorAll('li.now').forEach(li=>li.className='done');const li=document.createElement('li');li.className='now';li.innerHTML=`<span class="dot">${CHECK}</span><span></span>`;li.lastChild.textContent=txt;ul.appendChild(li);
+  if(ul.children.length>8)ul.firstChild.remove();}
+function endJob(st,text){busy=false;$('steps').querySelectorAll('li.now').forEach(li=>li.className='done');$('confirm').classList.remove('show');confirmOpen=false;$('stopBtn').hidden=true;
+  const ok=st==='finito';setWork(st==='errore'?'errore':ok?'finito':'pronto',ok?T('Fatto'):st==='errore'?T('Non ci sono riuscito'):T('Ok'),text&&text.length<=60?text:'');
+  if(text&&text.length>60){$('answer').textContent=text;$('answer').className='answer on';}
+  setTimeout(()=>{if(!busy){$('workCy').dataset.st='pronto';$('homeCy').dataset.st='pronto';}},2500);}
+function onState(ev){const st=ev.state,t=ev.text||'';
+  if(st==='pensa'&&!busy){startJob(t);return;}
+  if(!busy){$('homeCy').dataset.st=st==='ascolto'?'ascolto':st==='errore'?'errore':'pronto';return;}
+  if(st==='lavora'){setWork('lavora',T('Sto lavorando'),t.length<=80?t:'');addStep(t);}
+  else if(st==='aspetta'){confirmOpen=true;setWork('aspetta',T('Aspetto te'),T('Serve il tuo sì'));$('confQ').textContent=t;$('confirm').classList.add('show');if(cur!=='work')go('work');}
+  else if(st==='finito'||st==='errore'){endJob(st,t);}
+  else if(st==='pronto'&&ev.sticky){endJob('finito',t);}
+  else if(st==='pronto'&&t.startsWith(T('Fermato'))){endJob('pronto',T('Fermato.'));}
+  else if(st==='ascolto'){setWork('ascolto',T('Ti ascolto'),T('Correggimi pure.'));}}
+$('stopBtn').onclick=()=>{api('stop',{});};
+$('yes').onclick=()=>{api('answer',{yes:true});$('confirm').classList.remove('show');};
+$('no').onclick=()=>{api('answer',{yes:false});$('confirm').classList.remove('show');};
+
+// ---- lessons ----
+async function loadLessons(){const d=await api('lessons')||{lessons:[],notes:[]};const box=$('lessons');
+  if(ltab==='lessons'){box.innerHTML=d.lessons.length?d.lessons.map(l=>`<div class="lesson"><div class="tx">${esc(l.title)}<small>${esc(l.app)} · ${l.source==='watch'?T('guardando te'):esc(l.source||T('da te'))} · ${esc(l.date)}</small></div><button class="link" data-f="${esc(l.id)}">${T('Dimentica')}</button></div>`).join(''):`<div class="empty">${T('Ancora nessuna lezione. Premi “Inizia” e fagli vedere come fai una cosa.')}</div>`;
+    box.querySelectorAll('[data-f]').forEach(b=>b.onclick=async()=>{const row=b.closest('.lesson');row.style.opacity=.4;const r=await api('forget',{id:b.dataset.f});if(r&&r.ok){row.remove();toast(T('Lezione dimenticata.'));}else row.style.opacity=1;});}
+  else{const n=Array.isArray(d.notes)?d.notes:Object.entries(d.notes||{}).map(([k,v])=>k+': '+v);
+    box.innerHTML=n.length?n.map(x=>`<div class="lesson"><div class="tx">${esc(typeof x==='string'?x:(x.text||JSON.stringify(x)))}</div></div>`).join(''):`<div class="empty">${T('Nessuna nota. Digli “ricordati che…” e la trovi qui.')}</div>`;}}
+async function learnVideo(){const u=$('vidUrl').value.trim();if(!/^https?:\/\//i.test(u)){toast(T('Incolla un link che inizia con http.'));return;}
+  const b=$('vidBtn');if(b.disabled)return;b.disabled=true;b.textContent=T('Lo sto guardando…');
+  const r=await api('learn_video',{url:u});b.disabled=false;b.textContent=T('Impara');
+  if(r&&r.ok){$('vidUrl').value='';toast(r.say||T('Fatto'));loadLessons();}else toast((r&&r.say)||T('Non sono riuscito a guardarlo.'));}
+$('vidBtn').onclick=learnVideo;$('vidUrl').onkeydown=e=>{if(e.key==='Enter')learnVideo();};
+$('watchBtn').onclick=()=>{api('watch',{});toast(T('Ti guardo. Fai la tua cosa, poi premi il tuo tasto.'));};
+
+// ---- skills ----
+async function loadSkills(){const sk=await api('skills')||[];const box=$('skills');
+  box.innerHTML=sk.map(s=>{const nm=s.id.replace(/^user:/,'');return `<div class="skill${s.on?'':' off'}"><div class="ic">${esc(nm[0])}</div><div class="tx"><b>${esc(nm.replace(/[_-]/g,' '))}</b><span class="soon">${T(s.src==='account'?'account':s.mine?'tua':'Skyglow')}</span><small>${esc(s.title)}</small></div><button class="tog" role="switch" aria-checked="${s.on}" data-id="${esc(s.id)}" aria-label="${esc(nm)}"></button></div>`;}).join('')||`<div class="empty">${T('Nessuna skill trovata.')}</div>`;
+  box.querySelectorAll('.tog').forEach(t=>t.onclick=()=>{const on=t.getAttribute('aria-checked')!=='true';t.setAttribute('aria-checked',on);t.closest('.skill').classList.toggle('off',!on);
+    const off=[...box.querySelectorAll('.tog[aria-checked="false"]')].map(x=>x.dataset.id);setv('skills_off',off);});}
+
+// ---- connections ----
+const CC={'Collegato':'','Pronto':'','Presto':'grey','Non trovato':'grey','Da collegare':'ora','Da autorizzare':'ora','Non controllato':'grey','Non va':'ora'};
+async function loadConns(){if(!$('conns').children.length)$('conns').innerHTML=`<div class="empty">${T('Controllo i collegamenti…')}</div>`;const c=await api('connections')||[];
+  $('conns').innerHTML=c.map(x=>`<div class="conn"><div class="ic">${esc(x.name[0])}</div><div class="tx"><b>${esc(x.name)}</b><small>${esc(T(x.desc))}</small></div><span class="chip ${CC[x.status]??'grey'}">${esc(T(x.status))}</span></div>`).join('');
+  const ss=await api('sessions')||[];
+  $('sessions').innerHTML=ss.length?ss.map(s=>`<div class="lesson"><div class="tx">${esc(T(s.title))}<small>${esc(s.project||'—')} · ${T('{0} fa',ago(s.t))}</small></div><button class="btn ghost" data-sid="${esc(s.id)}">${T('Riapri')}</button></div>`).join(''):`<div class="empty">${T('Nessuna sessione di Claude Code trovata su questo PC.')}</div>`;
+  $('sessions').querySelectorAll('[data-sid]').forEach(b=>b.onclick=async()=>{b.disabled=true;const r=await api('session_open',{id:b.dataset.sid});b.disabled=false;toast(r&&r.ok?T('La apro nel terminale.'):T('Non sono riuscito ad aprirla.'));});}
+$('skFolder').onclick=()=>api('skills_folder',{});
+$('skReload').onclick=()=>{loadSkills();toast(T('Skill aggiornate.'));};
+
+// ---- ElevenLabs ----
+let elLoaded=false;
+function showEngine(force){const el=S.tts_engine==='elevenlabs';$('elBox').hidden=!el;$('pcBox').hidden=el;if(el&&cur==='voce'&&(force||!elLoaded)){elLoaded=true;loadEleven();}}
+async function loadEleven(){const box=$('elVoices');box.innerHTML=`<div class="empty">${T('Carico le tue voci…')}</div>`;const d=await api('eleven')||{};
+  $('elKeyInfo').textContent=d.has_key?T('Chiave salvata su questo PC. Per cambiarla incollane un’altra; per toglierla salva il campo vuoto.'):T('La trovi su elevenlabs.io, in Developers → API Keys. Resta solo su questo PC.');
+  if(!d.has_key){box.innerHTML=`<div class="empty">${T('Incolla la tua chiave per vedere le tue voci. Finché manca, parla con la voce del PC.')}</div>`;return;}
+  if(d.error){box.innerHTML=`<div class="empty">${esc(T(d.error))}. ${T('Intanto parla con la voce del PC.')}</div>`;return;}
+  box.innerHTML='';d.voices.forEach(v=>{const r=document.createElement('div');r.className='voice'+(S.eleven_voice===v.id?' sel':'');
+    r.innerHTML=`<button class="play" aria-label="${esc(T('Ascolta {0}',v.name))}"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2.5 1.5 8.5 5l-6 3.5z" fill="#17171A"/></svg></button><b style="font-weight:500">${esc(v.name)}</b><small style="color:var(--color-mute);font-size:13px">${esc(v.desc)}</small><span class="wave"><i></i><i></i><i></i><i></i></span><svg class="check" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#17171A"/><path d="M6 10.2 8.8 13 14 7.6" stroke="#F6F3EE" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    r.onclick=async()=>{box.querySelectorAll('.voice').forEach(x=>x.classList.toggle('sel',x===r));S.eleven_voice=v.id;await setv('eleven_voice',v.id);r.classList.add('playing');api('say',{text:T('Ciao, sono {0}, con la voce di {1}.',S.name,v.name)});setTimeout(()=>r.classList.remove('playing'),3200);};
+    box.appendChild(r);});
+  if(!d.voices.length)box.innerHTML=`<div class="empty">${T('Nel tuo account non ci sono voci.')}</div>`;}
+$('elSave').onclick=async()=>{const k=$('elKey').value.trim();$('elKey').value='';const r=await api('eleven_key',{key:k});toast(r&&r.has_key?T('Chiave salvata.'):T('Chiave tolta: parla con la voce del PC.'));loadEleven();};
+
+// ---- voices (Supertonic, on this PC) ----
+const VOICES=[['F5','Alba','calma'],['F1','Brezza','leggera'],['F2','Luna','dolce'],['F3','Nina','squillante'],['F4','Sole','calda'],['M1','Pietra','profonda'],['M2','Bosco','tranquilla'],['M3','Faro','chiara'],['M4','Vento','veloce'],['M5','Rocco','decisa']];
+function drawVoices(){const vb=$('voices');vb.innerHTML='';
+  VOICES.forEach(([id,n,d])=>{const r=document.createElement('div');r.className='voice'+(S.voice===id?' sel':'');
+    r.innerHTML=`<button class="play" aria-label="${esc(T('Ascolta {0}',n))}"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2.5 1.5 8.5 5l-6 3.5z" fill="#17171A"/></svg></button><b style="font-weight:500">${n}</b><small style="color:var(--color-mute);font-size:13px">${T(d)}</small><span class="wave"><i></i><i></i><i></i><i></i></span><svg class="check" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#17171A"/><path d="M6 10.2 8.8 13 14 7.6" stroke="#F6F3EE" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    r.onclick=async()=>{vb.querySelectorAll('.voice').forEach(x=>x.classList.toggle('sel',x===r));S.voice=id;await setv('voice_it',id);r.classList.add('playing');api('say',{text:T('Ciao, sono {0}. Questa è la mia voce.',S.name)});setTimeout(()=>r.classList.remove('playing'),2600);};
+    vb.appendChild(r);});}
+
+// ---- position picker ----
+const pg=$('posgrid');[['Sopra','top'],['Sotto','bottom'],['Sinistra','left'],['Destra','right']].forEach(([n,k])=>{const b=document.createElement('button');b.className='pos';b.dataset.v=k;
+  const st={top:'left:30%;top:8px;width:40%;height:9px',bottom:'left:30%;bottom:8px;width:40%;height:9px',left:'left:8px;top:22px;width:9px;height:28px',right:'right:8px;top:22px;width:9px;height:28px'}[k];
+  b.innerHTML=`<div class="sc"><div class="pl" style="${st}"></div></div>${T(n)}`;b.onclick=()=>{markPos(k);setv('bar_pos',k);};pg.appendChild(b);});
+function markPos(k){pg.querySelectorAll('.pos').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===k));}
+
+// ---- keys: browser key -> name the keyboard hook understands ----
+function keyFromEvent(e){const c=e.code;
+  const M={ControlRight:['right ctrl','Ctrl destro'],AltRight:['right alt','Alt destro'],ShiftRight:['right shift','Shift destro'],ControlLeft:['left ctrl','Ctrl sinistro'],Space:['space','Spazio'],CapsLock:['caps lock','Bloc Maiusc'],Pause:['pause','Pausa'],ScrollLock:['scroll lock','Bloc Scorr'],Insert:['insert','Ins']};
+  if(M[c])return M[c];if(/^F\d{1,2}$/.test(c))return[c.toLowerCase(),c];if(/^Key[A-Z]$/.test(c))return[c[3].toLowerCase(),c[3]];if(/^Digit\d$/.test(c))return[c[5],c[5]];return null;}
+function paintKey(){document.querySelectorAll('.k').forEach(k=>k.textContent=T(S.hotkey_label));}
+$('changeKey').onclick=()=>{const l=$('keyLbl');l.textContent=T('Premi un tasto…');
+  const h=ev=>{ev.preventDefault();if(ev.key==='Escape'){paintKey();removeEventListener('keydown',h,true);return;}const k=keyFromEvent(ev);if(!k){l.textContent=T('Quel tasto no, provane un altro');return;}
+    removeEventListener('keydown',h,true);S.hotkey_label=k[1];paintKey();setv('hotkey',k[0]);toast(T('Ora parli con {0}.',T(k[1])));};addEventListener('keydown',h,true);};
+async function fillMics(sel,onchange){const d=await api('mics')||{list:[],current:''};
+  sel.innerHTML=`<option value="">${T('Predefinito di Windows')}</option>`+d.list.map(m=>`<option value="${esc(m.name)}"${m.name===d.current?' selected':''}>${esc(m.name)}</option>`).join('');
+  sel.onchange=()=>{setv('mic_device',sel.value);toast(T('Microfono cambiato.'));onchange&&onchange();};}
+fillMics($('setMic'));
+const sl=$('setLang');sl.innerHTML=LANGS.map(([k,n])=>`<option value="${k}"${k===LANG?' selected':''}>${n}</option>`).join('');
+sl.onchange=async()=>{await setv('lang',sl.value);location.reload();};
+$('setName').onchange=e=>{const v=e.target.value.trim().replace(/[<>&]/g,'');if(v){setv('buddy_name',v);toast(T('Ora si chiama {0}.',v));}};
+$('quitBtn').onclick=()=>{api('quit',{});document.body.innerHTML='<p style="padding:40px;font-family:var(--font-body)">'+T('Skyglow è spento.')+'</p>';};
+
+// ---- settings in ----
+function applySettings(s){S=Object.assign(S,s);paintKey();
+  $('homeTitle').textContent=T('{0} è pronto.',S.name);if(document.activeElement!==$('setName'))$('setName').value=S.name;
+  document.querySelectorAll('#main [data-seg]').forEach(seg=>pick(seg,S[seg.dataset.key]));markPos(S.bar_pos);drawVoices();showEngine();
+  const st=$('status');st.classList.toggle('off',!S.ready);st.querySelector('span').textContent=S.ready?T('Collegato a Claude'):T('Mi accendo…');
+  if(!S.onboarded&&!obOpen)openOb();}
+
+// ---- live events ----
+function connect(){const es=new EventSource('/events');
+  es.onopen=()=>{};
+  es.onmessage=m=>{const ev=JSON.parse(m.data);
+    if(ev.type==='hello'||ev.type==='settings')applySettings(ev.settings);
+    else if(ev.type==='state'&&ev.show)onState(ev);
+    else if(ev.type==='usage'){U=ev.usage||{};drawPlan();}
+    else if(ev.type==='history'){loadRecent();if(cur==='cron')loadHistory();if(ev.item&&ev.item.status==='fermato')endJob('pronto',T('Fermato.'));}
+    else if(ev.type==='quit')document.body.innerHTML='';};
+  es.onerror=()=>{$('status').classList.add('off');$('status').querySelector('span').textContent=T('Non collegato');};}
+
+// ---------- first run ----------
+const ob=$('ob'),obStage=$('obStage'),dots=$('dots'),obBack=$('obBack');
+let obOpen=false,step=0,card=0,claudeOk=false,micOk=false,cyName='Iri',newKey=null;
+const STEPS=7;dots.innerHTML='<i></i>'.repeat(STEPS);
+const Wt=ms=>new Promise(r=>setTimeout(r,reduce?0:ms));
+const cyEl=st=>`<div class="cy" data-st="${st}" id="obCy"></div>`;
+function setCy(st){const c=$('obCy');if(c)c.dataset.st=st;}
+function openOb(){obOpen=true;step=0;card=0;cyName=S.name||'Iri';ob.classList.remove('hide');view(1);}
+function view(dir){obBack.textContent=T('← Indietro');dots.querySelectorAll('i').forEach((d,i)=>d.className=i===step?'on':i<step?'done':'');obBack.hidden=step===0;
+ const kl=T(S.hotkey_label);let h='';
+ if(step===0)h=`${cyEl('pronto')}<h2>${T('Ciao!')}</h2><p>${T('Sono il tuo aiutante sul PC. Mi parli, e io faccio le cose per te mentre guardi.')}</p><button class="btn obbtn" data-next>${T('Iniziamo')}</button>`;
+ if(step===1)h=`${cyEl('pronto')}<h2>${T('Come mi chiami?')}</h2><p>${T('Scegline uno o scrivi il nome che vuoi. Puoi cambiarlo quando vuoi.')}</p><div class="names">${['Iri','Glo','Pupi'].map(n=>`<button aria-pressed="${n===cyName}">${n}</button>`).join('')}</div><input class="obin" id="nameIn" placeholder="${T('Oppure scrivi un nome')}" maxlength="14"><div class="hello" id="hello">${T('Ciao, sono <b>{0}</b>.',esc(cyName))}</div><button class="btn obbtn" id="nameOk">${T('Va bene')}</button>`;
+ if(step===2)h=`${cyEl('aspetta')}<h2>${T('Collega Claude')}</h2><p>${T('Uso il tuo account Claude, quindi niente costi in più.')}</p><div id="cl" style="min-height:30px;margin-bottom:14px"></div><button class="btn obbtn" id="clBtn">${T('Controllo…')}</button>`;
+ if(step===3)h=`${cyEl('ascolto')}<h2>${T('Fammi sentire la tua voce')}</h2><p>${T('Che lingua parli? Poi di’ una frase qualsiasi.')}</p><div class="names" id="obLangs" style="flex-wrap:wrap;justify-content:center;max-width:400px;margin:0 auto 18px">${LANGS.map(([k,nm])=>`<button data-l="${k}" aria-pressed="${k===LANG}">${nm}</button>`).join('')}</div><select class="namein" id="obMic" style="width:320px;max-width:90%;display:block;margin:0 auto 14px"></select><div class="meter" id="meter">${'<i></i>'.repeat(14)}</div><button class="btn obbtn" id="micBtn">${micOk?T('Avanti'):T('Prova il microfono')}</button>`;
+ if(step===4)h=`${cyEl('pronto')}<h2>${T('Scegli il tuo tasto')}</h2><p>${T('Lo premi una volta e {0} ti ascolta. Lo ripremi e smette.',esc(cyName))}</p><div class="bigkey" id="bigkey">${esc(kl)}</div><p style="margin:-8px 0 18px;font-size:13px">${T('Premi sulla tastiera il tasto che vuoi usare. Consigliato: Ctrl destro o F9.')}</p><button class="btn obbtn" id="keyOk">${T('Avanti')}</button>`;
+ if(step===5)h=`<div class="cards3">${[['ascolto',T('Premi e parla'),T('Premi {0} e dimmi cosa fare, come a un amico.',esc(kl))],['lavora',T('Io lavoro, tu guardi'),T('Vedi la mia freccia muoversi sul tuo schermo. Puoi sempre interrompermi.')],['aspetta',T('Prima chiedo'),T('Prima di mandare, cancellare o pagare ti chiedo sempre. Esc due volte ferma tutto.')]].map((c,i)=>`<div class="card3" style="transform:translateX(${(i-card)*110}%);opacity:${i===card?1:0}"><div class="cy" data-st="${c[0]}"></div><b>${c[1]}</b><span>${c[2]}</span></div>`).join('')}</div><div class="dots" style="margin-bottom:18px" id="cdots">${[0,1,2].map(i=>`<i class="${i===card?'on':''}"></i>`).join('')}</div><button class="btn obbtn" id="cardBtn">${card<2?T('Avanti'):T('Ho capito')}</button><button class="skip" data-next>${T('Salta')}</button>`;
+ if(step===6)h=`${cyEl('ascolto')}<h2>${T('Proviamo!')}</h2><p>${T('Premi {0} e di’: “{1}”. Oppure premi il bottone.',`<span class="kbd">${esc(kl)}</span>`,T('apri Google'))}</p><div class="typed" id="typed"></div><button class="btn obbtn" id="tryBtn">${T('Fai la prova')}</button><button class="skip" id="obEnd">${T('Entra senza provare')}</button>`;
+ obStage.innerHTML=`<div class="obstep ${dir<0?'in-l':'in-r'}">${h}</div>`;wire();}
+function next(){if(step<STEPS-1){step++;view(1);}}
+obBack.onclick=()=>{if(step>0){step--;view(-1);}};
+function wire(){obStage.querySelectorAll('[data-next]').forEach(b=>b.onclick=next);
+ obStage.querySelectorAll('#obLangs button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;setv('lang',LANG);view(0);});
+ if(step===1){const nb=obStage.querySelectorAll('.names button'),inp=$('nameIn'),hello=$('hello');
+  const set=n=>{cyName=n||'Iri';hello.innerHTML=T('Ciao, sono <b>{0}</b>.',esc(cyName));setCy('finito');clearTimeout(window._nt);window._nt=setTimeout(()=>setCy('pronto'),900);};
+  nb.forEach(b=>b.onclick=()=>{nb.forEach(x=>x.setAttribute('aria-pressed',x===b));inp.value='';set(b.textContent);});
+  inp.oninput=()=>{nb.forEach(x=>x.setAttribute('aria-pressed',false));setCy('ascolto');const v=inp.value.trim().replace(/[<>&]/g,'');hello.innerHTML=v?T('Ciao, sono <b>{0}</b>.',esc(v)):'';if(v)cyName=v;};
+  $('nameOk').onclick=()=>{setv('buddy_name',cyName);next();};}
+ if(step===2){const b=$('clBtn'),cl=$('cl');
+  const check=async()=>{b.disabled=true;b.textContent=T('Controllo…');setCy('pensa');const ok=!!((await api('claude_status'))||{}).ok;
+    claudeOk=ok;b.disabled=false;if(ok){cl.innerHTML=`<span class="chip">${T('Collegato')}</span>`;setCy('finito');b.textContent=T('Avanti');b.onclick=next;}
+    else{cl.innerHTML=`<span class="chip ora">${T('Non trovo Claude sul PC')}</span>`;setCy('errore');b.textContent=T('Riprova');b.onclick=check;
+      $('obStage').querySelector('p').textContent=T('Installa Claude Code e accedi col tuo account Claude, poi premi Riprova. Non vedo mai la tua password.');}};
+  check();}
+ if(step===3){fillMics($('obMic'),()=>{micOk=false;$('micBtn').textContent=T('Prova il microfono');setCy('ascolto');});const b=$('micBtn');b.onclick=async()=>{if(micOk)return next();b.disabled=true;b.textContent=T('Ti ascolto…');const bars=[...document.querySelectorAll('#meter i')];
+   await api('mic',{on:true});let peak=0;const tEnd=Date.now()+3200;
+   while(Date.now()<tEnd){const r=await api('mic');const v=r?r.level:0;peak=Math.max(peak,v);bars.forEach((x,i)=>{const hh=Math.max(6,v*28*(0.55+0.45*Math.abs(Math.sin(Date.now()/140+i*.7))));x.style.height=hh+'px';x.style.background=hh>8?'var(--color-accent)':'var(--color-line)';});await Wt(90);}
+   await api('mic',{on:false});bars.forEach(x=>{x.style.height='6px';x.style.background='var(--color-line)';});b.disabled=false;
+   if(peak>0.08){micOk=true;setCy('finito');b.textContent=T('Ti sento bene — Avanti');}else{setCy('errore');b.textContent=T('Non ti sento, riprova');toast(T('Se non ti sento, scegli un altro microfono qui sopra.'));}};}
+ if(step===4){const bk=$('bigkey');newKey=null;window._kh&&removeEventListener('keydown',window._kh,true);
+  window._kh=e=>{if(step!==4)return;if(['Tab','Enter','Escape'].includes(e.key))return;e.preventDefault();const k=keyFromEvent(e);if(!k){bk.textContent=T('Quel tasto no');return;}
+    newKey=k;bk.textContent=T(k[1]);bk.classList.add('pressed');setTimeout(()=>bk.classList.remove('pressed'),120);setCy('finito');setTimeout(()=>setCy('pronto'),700);};addEventListener('keydown',window._kh,true);
+  $('keyOk').onclick=()=>{if(newKey){S.hotkey_label=newKey[1];paintKey();setv('hotkey',newKey[0]);}next();};}
+ if(step===5){$('cardBtn').onclick=()=>{if(card<2){card++;obStage.querySelectorAll('.card3').forEach((c,i)=>{c.style.transform=`translateX(${(i-card)*110}%)`;c.style.opacity=i===card?1:0;});document.querySelectorAll('#cdots i').forEach((d,i)=>d.className=i===card?'on':'');if(card===2)$('cardBtn').textContent=T('Ho capito');}else next();};}
+ if(step===6){const b=$('tryBtn');$('obEnd').onclick=finishOb;
+   b.onclick=()=>{b.disabled=true;$('typed').textContent='“'+T('apri Google')+'”';setCy('lavora');api('text',{text:T('apri Google')});window._tw=true;};}
+}
+function obState(ev){if(!obOpen||step!==6)return;const ty=$('typed'),b=$('tryBtn');if(!ty)return;
+  if(ev.state==='ascolto'){setCy('ascolto');ty.textContent=T('Ti ascolto…');}
+  else if(ev.state==='pensa'){setCy('pensa');if(ev.text)ty.textContent='“'+ev.text+'”';b.disabled=true;}
+  else if(ev.state==='lavora')setCy('lavora');
+  else if(ev.state==='finito'||(ev.state==='pronto'&&ev.sticky)){setCy('finito');ty.textContent=T('Fatto! Sei pronto.');b.disabled=false;b.textContent=T('Entra');b.onclick=finishOb;}
+  else if(ev.state==='errore'){setCy('errore');ty.textContent=T('Non ci sono riuscito. Riprova o entra.');b.disabled=false;b.textContent=T('Riprova');}}
+const LANG0=LANG;
+function finishOb(){obOpen=false;ob.classList.add('hide');setv('onboarded',true).then(()=>{if(LANG!==LANG0)location.reload();});go('home');}
+$('replay').onclick=openOb;
+const _onState=onState;onState=ev=>{obState(ev);_onState(ev);};
+
+go('home');connect();
+document.fonts&&document.fonts.ready.then(syncAll);
+</script>
+</body>
+</html>

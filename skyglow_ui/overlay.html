@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · component: on-screen bar + ciclope · genre: playful · theme: custom Alba */
+:root{--paper:#F6F3EE;--line:#E1DBD1;--ink:#17171A;--mute:#6E6A64;--ora:#FF8A3D;--font:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;font-family:var(--font);color:var(--ink);user-select:none}
+.peek{position:absolute;pointer-events:none}
+.pe{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+.sw{position:absolute;filter:drop-shadow(0 8px 18px rgba(23,23,26,.18))}
+.bar{position:absolute;inset:0;background:var(--paper);border:1px solid var(--line);border-radius:999px;opacity:0}
+.mini{position:absolute;opacity:0}.mini svg,.agent svg{width:100%;height:100%;display:block}
+.icon{position:absolute;opacity:0}
+.txt{position:absolute;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500;opacity:0}
+.panel{position:absolute;max-width:520px;background:var(--paper);border-radius:18px;padding:14px 18px;font-size:17px;font-weight:500;line-height:1.38;opacity:0;filter:drop-shadow(0 10px 22px rgba(23,23,26,.18));white-space:pre-wrap;transition:opacity .18s cubic-bezier(.2,.8,.2,1),transform .18s cubic-bezier(.2,.8,.2,1)}
+.panel.on{opacity:1}
+.panel small{display:block;color:var(--mute);font-size:13px;font-weight:400;margin-top:6px}
+.panel .k{display:inline-block;background:#fff;border-radius:6px;padding:1px 7px;font-weight:600;font-size:13px;box-shadow:inset 0 -1px 0 var(--line)}
+.agent{position:absolute;left:0;top:0;opacity:0;transform-origin:0 0;pointer-events:none}
+.aglab{position:absolute;background:var(--paper);color:var(--ink);font-size:13px;font-weight:500;padding:5px 10px;border-radius:8px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.25);opacity:0;transition:opacity .18s}
+/* asleep while Skyglow starts: z z Z floating up, one after the other */
+.pz,.bz{font-weight:600;pointer-events:none;white-space:nowrap}
+.pz{position:absolute;left:74%;top:56%;font-size:13px;color:var(--paper);text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.bz{display:inline-block;margin-left:8px;color:var(--ink);font-size:.8em}
+.pz span,.bz span{display:inline-block;opacity:0;animation:zz 2.4s cubic-bezier(.2,.8,.2,1) infinite}
+.pz span:nth-child(2),.bz span:nth-child(2){animation-delay:.8s;font-size:1.2em}
+.pz span:nth-child(3),.bz span:nth-child(3){animation-delay:1.6s;font-size:1.45em}
+@keyframes zz{0%{opacity:0;transform:translate(0,4px)}25%{opacity:1}100%{opacity:0;transform:translate(6px,-10px)}}
+@media (prefers-reduced-motion: reduce){.pz span,.bz span{animation:none;opacity:.8}}
+.ripple{position:absolute;width:30px;height:30px;border-radius:50%;border:3px solid var(--ora);pointer-events:none}
+</style></head><body>
+<script src="/ui/lang.js"></script>
+<script src="/ui/i18n.js"></script>
+<script src="/ui/engine.js"></script>
+<script>
+const INK='#17171A',PAP='#F6F3EE',ORA='#FF8A3D';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sp=reduce?0:1;
+let S={bar_pos:'top',bar_size:64,finish:'txt',name:'Iri',hotkey_label:'Ctrl destro'};
+let asleep=false,booting=false;      // Skyglow is still starting: the ciclope sleeps until it is ready
+const ZZ=c=>`<div class="${c}"><span>z</span><span>z</span><span>Z</span></div>`;
+let mode='rest',busy=false,curSt=CY.byId('pronto'),st0=performance.now(),els={},hideT=null,lastText='';
+const WORKING=new Set(['pensa','lavora','legge','cerca','turbo','musica','impara','aspetta']);
+const LAB={pronto:T('Pronto'),ascolto:T('Ti ascolto…'),pensa:T('Ci penso…'),lavora:T('Sto lavorando…'),errore:T('Ops, riprovo'),finito:T('Fatto'),aspetta:T('Aspetto te'),legge:T('Leggo lo schermo…'),impara:T('Imparo…')};
+const ESS={pensa:T('Ci penso…'),lavora:T('Sto lavorando…'),errore:T('Ops'),aspetta:T('Aspetto te'),finito:T('Fatto')};
+const f=n=>Math.round(n*100)/100;
+const eyeS=(cx,cy,r,lx,ly)=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff"/><circle cx="${f(cx+lx*r*.38)}" cy="${f(cy+ly*r*.38)}" r="${f(r*.47)}" fill="${INK}"/><circle cx="${f(cx+lx*r*.38-r*.16)}" cy="${f(cy+ly*r*.38-r*.19)}" r="${f(r*.12)}" fill="#fff"/><path d="M ${f(cx-r*.95)} ${f(cy-r*.3)} A ${r} ${r} 0 0 1 ${f(cx+r*.95)} ${f(cy-r*.3)}" stroke="${INK}" stroke-width="${f(r*.25)}" fill="none" stroke-linecap="round"/>`;
+const MIC=`<svg width="100%" height="100%" viewBox="0 0 20 20"><rect x="7" y="2" width="6" height="10" rx="3" fill="none" stroke="${INK}" stroke-width="1.8"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v3" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+const STOP=`<svg width="100%" height="100%" viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="${INK}"/><rect x="12" y="12" width="10" height="10" rx="2" fill="${PAP}"/></svg>`;
+const W=()=>innerWidth,H=()=>innerHeight;
+const wait=ms=>new Promise(r=>setTimeout(r,ms*sp));
+const A=(el,kf,o)=>el.animate(kf,{fill:'both',easing:'cubic-bezier(.2,.8,.2,1)',...o});
+
+function geo(){const k=S.bar_size/64,p=S.bar_pos;
+  if(p==='top'||p==='bottom'){const w=440*k,h=64*k,x=(W()-w)/2,y=p==='top'?18:H()-18-h;return {k,hor:true,x,y,w,h,ax:x+32*k,ay:y+32*k};}
+  const w=64*k,h=210*k,x=p==='left'?16:W()-16-w,y=(H()-h)/2;return {k,hor:false,x,y,w,h,ax:x+32*k,ay:y+32*k};}
+function peekPos(g){const p=S.bar_pos;
+  if(p==='top')return {cx:g.ax,cy:-2,dx:0,dy:1}; if(p==='bottom')return {cx:g.ax,cy:H()+2,dx:0,dy:-1};
+  if(p==='left')return {cx:-2,cy:g.ay,dx:1,dy:0}; return {cx:W()+2,cy:g.ay,dx:-1,dy:0};}
+function mk(cls,html=''){const d=document.createElement('div');d.className=cls+' dyn';d.innerHTML=html;document.body.appendChild(d);return d;}
+function build(){document.querySelectorAll('.dyn').forEach(e=>e.remove());
+  const g=geo(),pk=peekPos(g),k=g.k;
+  const sw=mk('sw');Object.assign(sw.style,{left:g.x+'px',top:g.y+'px',width:g.w+'px',height:g.h+'px'});
+  const bar=document.createElement('div');bar.className='bar';sw.appendChild(bar);
+  const mini=document.createElement('div');mini.className='mini';Object.assign(mini.style,{left:2*k+'px',top:'0px',width:64*k+'px',height:64*k+'px'});sw.appendChild(mini);
+  const mic=document.createElement('div');mic.className='icon';mic.innerHTML=MIC;const stop=document.createElement('div');stop.className='icon';stop.innerHTML=STOP;
+  Object.assign(mic.style,{width:22*k+'px',height:22*k+'px'});Object.assign(stop.style,{width:36*k+'px',height:36*k+'px'});
+  if(g.hor){Object.assign(mic.style,{left:g.w-92*k+'px',top:21*k+'px'});Object.assign(stop.style,{left:g.w-50*k+'px',top:14*k+'px'});}
+  else{Object.assign(mic.style,{left:21*k+'px',top:110*k+'px'});Object.assign(stop.style,{left:14*k+'px',top:154*k+'px'});}
+  sw.append(mic,stop);
+  let txt=null;if(g.hor){txt=document.createElement('div');txt.className='txt';Object.assign(txt.style,{left:72*k+'px',top:19*k+'px',width:g.w-180*k+'px',fontSize:18*k+'px'});sw.appendChild(txt);}
+  const panel=mk('panel');
+  const ex=40+pk.dx*9,ey=40+pk.dy*9;
+  const sleepEye=`<path d="M ${ex-9} ${ey-1} Q ${ex} ${ey+5} ${ex+9} ${ey-1}" stroke="${INK}" stroke-width="3.4" fill="none" stroke-linecap="round"/>`;
+  const head=mk('peek',`<svg width="100%" height="100%" viewBox="0 0 80 80" style="overflow:visible"><circle cx="40" cy="40" r="30" fill="${ORA}"/>${asleep?sleepEye:`<g class="pe">${eyeS(ex,ey,12,pk.dx*.7,pk.dy*.7)}</g>`}</svg>`+(asleep?ZZ('pz'):''));
+  Object.assign(head.style,{left:pk.cx-40*k+'px',top:pk.cy-40*k+'px',width:80*k+'px',height:80*k+'px'});
+  const agent=mk('agent');Object.assign(agent.style,{width:80*k+'px',height:80*k+'px'});const agsvg=document.createElement('div');agsvg.style.cssText='width:100%;height:100%';
+  const aglab=document.createElement('div');aglab.className='aglab';aglab.style.left=18*k+'px';aglab.style.top=74*k+'px';agent.append(agsvg,aglab);
+  els={g,pk,sw,bar,mini,mic,stop,txt,panel,head,agent,agsvg,aglab};
+  els.clipClosed=g.hor?`inset(0px ${g.w-64*k}px 0px 0px round ${32*k}px)`:`inset(0px 0px ${g.h-64*k}px 0px round ${32*k}px)`;
+  els.clipOpen=`inset(0px 0px 0px 0px round ${32*k}px)`;
+  sw.style.clipPath=els.clipClosed;mode='rest';}
+
+function setState(id){const n=CY.byId(id);if(n.id!==curSt.id){curSt=n;st0=performance.now();}}
+(function loop(now){const t=reduce?0:now-st0;
+  if(mode!=='rest'&&els.mini)els.mini.innerHTML=CY.render(curSt,t);
+  if(mode==='cursor'&&els.agsvg){els.agsvg.innerHTML=CY.render(curSt,t);const l=ESS[curSt.id];els.aglab.textContent=l||'';els.aglab.style.opacity=l&&!(curSt.id==='finito'&&S.finish==='voice')?1:0;}
+  requestAnimationFrame(loop);})(performance.now());
+
+function placePanel(){const {g,panel}=els;const k=g.k;panel.style.left=panel.style.right=panel.style.top=panel.style.bottom='';
+  const p=S.bar_pos;
+  if(p==='top'){panel.style.left=Math.max(12,g.x)+'px';panel.style.top=g.y+g.h+12+'px';}
+  else if(p==='bottom'){panel.style.left=Math.max(12,g.x)+'px';panel.style.bottom=(H()-g.y)+12+'px';}
+  else if(p==='left'){panel.style.left=g.x+g.w+14+'px';panel.style.top=g.y+8+'px';}
+  else {panel.style.right=(W()-g.x)+14+'px';panel.style.top=g.y+8+'px';}}
+function showPanel(html){const {panel}=els;if(!html){panel.classList.remove('on');return;}placePanel();panel.innerHTML=html;panel.classList.add('on');}
+const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function setText(st,text){const {g,txt}=els;const short=LAB[st]||'';let pill=short,panel='';
+  if(st==='aspetta'){panel=`${esc(text)}<small><span class="k">${esc(T(S.hotkey_label))}</span> ${T('sì')} &nbsp;·&nbsp; <span class="k">Esc</span> ${T('no')}</small>`;}
+  else if(st==='pensa'&&text){panel='“'+esc(text)+'”';}
+  else if(text){if(g.hor&&text.length<=34){pill=text;}else{panel=esc(text);if(!pill)pill=text;}}
+  if(txt)txt.textContent=pill;
+  if(!g.hor&&!panel&&pill)panel=esc(pill);
+  showPanel(panel);}
+
+async function doOpen(noIcons){const {g,pk,sw,bar,mini,mic,stop,txt,head}=els;const dx=g.ax-pk.cx,dy=g.ay-pk.cy;
+  A(head,[{transform:'translate(0,0)',opacity:1,offset:0},{transform:`translate(${dx}px,${dy}px)`,opacity:1,offset:.72},{transform:`translate(${dx}px,${dy}px)`,opacity:0,offset:1}],{duration:330*sp});
+  A(bar,[{opacity:0},{opacity:1}],{duration:120*sp,delay:160*sp});
+  A(mini,[{opacity:0,transform:'scale(.85)'},{opacity:1,transform:'scale(1)'}],{duration:140*sp,delay:220*sp});
+  A(sw,[{clipPath:els.clipClosed},{clipPath:els.clipOpen}],{duration:300*sp,delay:280*sp,easing:'cubic-bezier(.65,0,.35,1)'});
+  els.iconsOn=!noIcons;
+  if(!noIcons)[mic,stop].forEach((e,i)=>A(e,[{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:160*sp,delay:(480+i*60)*sp}));
+  if(txt)A(txt,[{opacity:0},{opacity:1}],{duration:160*sp,delay:500*sp});
+  mode='bar';await wait(560);}
+
+// ---- starting up: asleep on the edge -> bar "<name> si sveglia… zzZ" (loop) -> wakes up -> "<name> è pronto." -> back to the edge
+function sleepLabel(html){const {g,txt}=els;if(txt){txt.style.overflow='visible';txt.innerHTML=html;}else{showPanel(html);}}
+async function startLoading(){booting=true;asleep=true;build();setState('sonno');
+  els.head.animate([{opacity:0},{opacity:1}],{duration:300*sp,fill:'both'});
+  await wait(900);if(!booting)return;
+  await doOpen(true);if(!booting)return;
+  sleepLabel(T('{0} si sveglia…',esc(S.name))+ZZ('bz'));}
+async function wakeUp(){if(!booting)return;booting=false;
+  if(mode==='rest'){asleep=false;build();return;}     // it got ready before the bar even opened
+  setState('sveglia');sleepLabel(T('{0} si sveglia…',esc(S.name)));
+  await wait(1700);
+  sleepLabel(T('{0} è pronto.',esc(S.name)));
+  await wait(850);setState('pronto');     // "sveglia" plays once: then the normal, awake ciclope
+  await wait(1150);
+  asleep=false;if(mode==='bar')await doClose();setState('pronto');}
+async function doClose(){const {g,pk,sw,bar,mini,mic,stop,txt,head}=els;const dx=g.ax-pk.cx,dy=g.ay-pk.cy;
+  showPanel('');if(txt)A(txt,[{opacity:1},{opacity:0}],{duration:100*sp});
+  if(els.iconsOn!==false)[stop,mic].forEach((e,i)=>A(e,[{opacity:1},{opacity:0}],{duration:100*sp,delay:(30+i*30)*sp}));
+  A(sw,[{clipPath:els.clipOpen},{clipPath:els.clipClosed}],{duration:220*sp,delay:90*sp,easing:'cubic-bezier(.65,0,.35,1)'});
+  A(mini,[{opacity:1},{opacity:0}],{duration:90*sp,delay:300*sp});A(bar,[{opacity:1},{opacity:0}],{duration:100*sp,delay:330*sp});
+  head.getAnimations().forEach(a=>a.cancel());
+  A(head,[{transform:`translate(${dx}px,${dy}px)`,opacity:0,offset:0},{transform:`translate(${dx}px,${dy}px)`,opacity:1,offset:.3},{transform:'translate(0,0)',opacity:1,offset:1}],{duration:320*sp,delay:300*sp,easing:'cubic-bezier(.5,0,.4,1)'});
+  await wait(640);build();}
+
+// ---- cursor mode ----
+let CP={x:0,y:0},cursorTarget=null;
+window.cur=(x,y)=>{CP={x,y};if(mode==='cursor'&&!cursorTarget)placeAgent();};
+function placeAgent(){const k=els.g.k;els.agent.style.transform=`translate(${CP.x-15*k}px,${CP.y-8*k}px)`;}
+async function toCursor(){const {g,sw,bar,mini,mic,stop,txt,agent}=els;
+  showPanel('');if(txt)A(txt,[{opacity:1},{opacity:0}],{duration:100*sp});
+  [stop,mic].forEach(e=>A(e,[{opacity:1},{opacity:0}],{duration:100*sp}));
+  A(sw,[{clipPath:els.clipOpen},{clipPath:els.clipClosed}],{duration:220*sp,easing:'cubic-bezier(.65,0,.35,1)'});
+  await wait(240);const k=g.k;
+  agent.style.transform=`translate(${g.x+2*k}px,${g.y}px) scale(.8)`;agent.style.opacity=1;
+  A(mini,[{opacity:1},{opacity:0}],{duration:60*sp});A(bar,[{opacity:1},{opacity:0}],{duration:140*sp});
+  mode='cursor';cursorTarget=true;
+  await agent.animate([{transform:`translate(${g.x+2*k}px,${g.y}px) scale(.8)`},{transform:`translate(${CP.x-15*k}px,${CP.y-8*k}px) scale(1)`}],{duration:500*sp,easing:'cubic-bezier(.65,0,.35,1)'}).finished;
+  cursorTarget=null;placeAgent();}
+async function fromCursor(){const {g,sw,bar,mini,mic,stop,txt,agent}=els;const k=g.k;cursorTarget=true;
+  await agent.animate([{transform:agent.style.transform},{transform:`translate(${g.x+2*k}px,${g.y}px) scale(.8)`}],{duration:420*sp,easing:'cubic-bezier(.65,0,.35,1)'}).finished;
+  agent.style.opacity=0;cursorTarget=null;
+  A(bar,[{opacity:1},{opacity:1}],{duration:1});A(mini,[{opacity:1},{opacity:1}],{duration:1});
+  A(sw,[{clipPath:els.clipClosed},{clipPath:els.clipOpen}],{duration:300*sp,easing:'cubic-bezier(.65,0,.35,1)'});
+  [mic,stop].forEach((e,i)=>A(e,[{opacity:0},{opacity:1}],{duration:160*sp,delay:(200+i*60)*sp}));
+  if(txt)A(txt,[{opacity:0},{opacity:1}],{duration:160*sp,delay:220*sp});
+  mode='bar';await wait(320);setText(curSt.id,lastText);}
+async function cursorHome(){const {pk,agent,head}=els;const k=els.g.k;cursorTarget=true;
+  await agent.animate([{transform:agent.style.transform,opacity:1},{transform:`translate(${pk.cx-40*k}px,${pk.cy-40*k}px) scale(.8)`,opacity:0}],{duration:560*sp,easing:'cubic-bezier(.65,0,.35,1)'}).finished;
+  agent.style.opacity=0;cursorTarget=null;build();setState('pronto');head.animate([{opacity:0},{opacity:1}],{duration:220});}
+
+// ---- events from the brain ----
+let queue=Promise.resolve();
+function run(fn){queue=queue.then(fn).catch(e=>console.log(e));}
+function onState(ev){clearTimeout(hideT);const st=ev.state;lastText=ev.text||'';
+  run(async()=>{
+    if(mode==='cursor'){setState(st);
+      if(st==='finito'||st==='errore'||(st==='pronto'&&!ev.sticky)){if(st==='finito'&&S.finish!=='txt')say(T('Fatto'));await wait(1800);if(mode==='cursor')await cursorHome();}
+      else if(st==='aspetta'||ev.sticky){await fromCursor();}
+      if(mode==='cursor'||!(st==='aspetta'||ev.sticky))return;}
+    setState(st);
+    if(mode==='rest')await doOpen();
+    setText(st,lastText);
+    if(st==='finito'&&S.finish!=='txt'&&!ev.sticky)say(T('Fatto'));
+    // everything closes by itself once there was time to read it; only "aspetta" (needs your yes) stays open
+    if(st!=='aspetta'&&!WORKING.has(st)&&st!=='ascolto'){
+      const words=(lastText||'').split(/\s+/).filter(Boolean).length;
+      const ms=ev.sticky?Math.min(25000,Math.max(4000,words*380)):(ev.hide_ms||Math.min(20000,Math.max(1800,words*300)));
+      hideT=setTimeout(()=>run(async()=>{if(mode==='bar')await doClose();}),ms);}
+    else if(WORKING.has(st)&&st!=='aspetta'){   // safety net: a job that went silent for 90 s does not keep the bar open forever
+      hideT=setTimeout(()=>run(async()=>{if(mode==='bar')await doClose();else if(mode==='cursor')await cursorHome();}),90000);}
+  });}
+function say(t){fetch('/api/say',{method:'POST',headers:{'X-Skyglow':'1'},body:JSON.stringify({text:t})}).catch(()=>{});}
+function connect(){const es=new EventSource('/events');
+  es.onmessage=m=>{const ev=JSON.parse(m.data);
+    if(ev.type==='hello'||ev.type==='settings'){const s=ev.settings;if(s.lang&&s.lang!==LANG){if(mode==='rest'&&!booting){location.reload();return;}}const relayout=s.bar_pos!==S.bar_pos||s.bar_size!==S.bar_size;S=Object.assign(S,s);
+      if(ev.type==='hello'&&!s.ready&&!booting){run(startLoading);return;}
+      if(s.ready&&booting){run(wakeUp);return;}
+      if(relayout&&mode==='rest'&&!booting)build();}
+    else if(ev.type==='state'&&ev.show)onState(ev);
+    else if(ev.type==='hide'){clearTimeout(hideT);run(async()=>{if(mode==='bar')await doClose();else if(mode==='cursor')await cursorHome();});}
+    else if(ev.type==='collapse'){run(async()=>{if(mode==='bar'&&WORKING.has(curSt.id))await toCursor();else if(mode==='cursor')await fromCursor();});}
+    else if(ev.type==='quit'){document.body.innerHTML='';}};
+  es.onerror=()=>{};}
+addEventListener('resize',()=>{if(mode==='rest')build();});
+build();connect();
+</script></body></html>

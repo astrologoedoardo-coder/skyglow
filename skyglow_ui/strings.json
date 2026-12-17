@@ -1,0 +1,2067 @@
+{
+"Piano": [
+"Plan",
+"Plan",
+"Forfait",
+"Plan",
+"Plano"
+],
+"Mi accendo…": [
+"Starting up…",
+"Arrancando…",
+"Je démarre…",
+"Ich starte…",
+"Iniciando…"
+],
+"Pronto.": [
+"Ready.",
+"Listo.",
+"Prêt.",
+"Bereit.",
+"Pronto."
+],
+"Premi": [
+"Press",
+"Pulsa",
+"Appuie sur",
+"Drück",
+"Aperte"
+],
+"e parla. Ripremi quando hai finito.": [
+"and talk. Press again when you're done.",
+"y habla. Vuelve a pulsar cuando termines.",
+"et parle. Appuie encore quand tu as fini.",
+"und sprich. Drück nochmal, wenn du fertig bist.",
+"e fale. Aperte de novo quando terminar."
+],
+"Oppure scrivilo qui…": [
+"Or type it here…",
+"O escríbelo aquí…",
+"Ou écris-le ici…",
+"Oder schreib es hier…",
+"Ou escreva aqui…"
+],
+"Invia": [
+"Send",
+"Enviar",
+"Envoyer",
+"Senden",
+"Enviar"
+],
+"Velocità": [
+"Speed",
+"Velocidad",
+"Vitesse",
+"Tempo",
+"Velocidade"
+],
+"Normale": [
+"Normal",
+"Normal",
+"Normal",
+"Normal",
+"Normal"
+],
+"Turbo": [
+"Turbo",
+"Turbo",
+"Turbo",
+"Turbo",
+"Turbo"
+],
+"del tuo piano Claude per le prossime 5 ore": [
+"of your Claude plan for the next 5 hours",
+"de tu plan de Claude para las próximas 5 horas",
+"de ton forfait Claude pour les 5 prochaines heures",
+"deines Claude-Plans für die nächsten 5 Stunden",
+"do seu plano Claude nas próximas 5 horas"
+],
+"Poco fa": [
+"Recently",
+"Hace poco",
+"Récemment",
+"Eben gerade",
+"Há pouco"
+],
+"Ci penso": [
+"Thinking",
+"Lo pienso",
+"Je réfléchis",
+"Ich denke nach",
+"Pensando"
+],
+"Preparo i passi…": [
+"Planning the steps…",
+"Preparo los pasos…",
+"Je prépare les étapes…",
+"Ich plane die Schritte…",
+"Preparando os passos…"
+],
+"Fermo": [
+"Stop",
+"Para",
+"Stop",
+"Stopp",
+"Parar"
+],
+"Hai detto": [
+"You said",
+"Dijiste",
+"Tu as dit",
+"Du hast gesagt",
+"Você disse"
+],
+"Prima di mandare messaggi, cancellare o pagare chiedo sempre.": [
+"I always ask before sending messages, deleting or paying.",
+"Siempre pregunto antes de enviar mensajes, borrar o pagar.",
+"Je demande toujours avant d'envoyer des messages, de supprimer ou de payer.",
+"Ich frage immer, bevor ich Nachrichten sende, lösche oder bezahle.",
+"Sempre pergunto antes de enviar mensagens, apagar ou pagar."
+],
+"sì": [
+"yes",
+"sí",
+"oui",
+"ja",
+"sim"
+],
+"no": [
+"no",
+"no",
+"non",
+"nein",
+"não"
+],
+"Cronologia": [
+"History",
+"Historial",
+"Historique",
+"Verlauf",
+"Histórico"
+],
+"Tutto quello che gli hai chiesto. Solo il testo: niente foto dello schermo, niente audio.": [
+"Everything you asked. Text only: no screenshots, no audio.",
+"Todo lo que le pediste. Solo texto: sin capturas de pantalla ni audio.",
+"Tout ce que tu lui as demandé. Texte seulement : pas de captures d'écran, pas d'audio.",
+"Alles, worum du gebeten hast. Nur Text: keine Screenshots, kein Audio.",
+"Tudo o que você pediu. Só texto: sem capturas de tela, sem áudio."
+],
+"Cerca in quello che hai chiesto…": [
+"Search what you asked…",
+"Busca en lo que pediste…",
+"Cherche dans tes demandes…",
+"Durchsuche deine Anfragen…",
+"Pesquise no que você pediu…"
+],
+"Impara": [
+"Learn",
+"Aprende",
+"Apprendre",
+"Lernen",
+"Aprender"
+],
+"Più lo usi, più diventa bravo. Insegnagli tu.": [
+"The more you use it, the better it gets. Teach it yourself.",
+"Cuanto más lo usas, mejor se vuelve. Enséñale tú.",
+"Plus tu l'utilises, meilleur il devient. Apprends-lui toi-même.",
+"Je mehr du es nutzt, desto besser wird es. Bring es ihm selbst bei.",
+"Quanto mais você usa, melhor ele fica. Ensine você mesmo."
+],
+"Guardami lavorare": [
+"Watch me work",
+"Mírame trabajar",
+"Regarde-moi travailler",
+"Schau mir zu",
+"Me veja trabalhar"
+],
+"Fai tu una cosa: lui guarda e se la ricorda. Non registra quello che scrivi.": [
+"Do something yourself: it watches and remembers. It doesn't record what you type.",
+"Haz algo tú: él mira y lo recuerda. No graba lo que escribes.",
+"Fais quelque chose : il regarde et s'en souvient. Il n'enregistre pas ce que tu tapes.",
+"Mach etwas vor: es schaut zu und merkt es sich. Was du tippst, wird nicht aufgezeichnet.",
+"Faça algo: ele observa e lembra. Ele não grava o que você digita."
+],
+"Inizia": [
+"Start",
+"Empezar",
+"Commencer",
+"Starten",
+"Começar"
+],
+"Impara da un video": [
+"Learn from a video",
+"Aprende de un vídeo",
+"Apprendre d'une vidéo",
+"Aus einem Video lernen",
+"Aprender com um vídeo"
+],
+"Presto": [
+"Soon",
+"Pronto",
+"Bientôt",
+"Bald",
+"Em breve"
+],
+"Lo guarda e prende appunti.": [
+"It watches it and takes notes.",
+"Lo mira y toma notas.",
+"Il la regarde et prend des notes.",
+"Es schaut es an und macht Notizen.",
+"Ele assiste e faz anotações."
+],
+"Incolla un link YouTube o Reel": [
+"Paste a YouTube or Reel link",
+"Pega un enlace de YouTube o Reel",
+"Colle un lien YouTube ou Reel",
+"Füge einen YouTube- oder Reel-Link ein",
+"Cole um link do YouTube ou Reel"
+],
+"Lezioni": [
+"Lessons",
+"Lecciones",
+"Leçons",
+"Lektionen",
+"Lições"
+],
+"Note": [
+"Notes",
+"Notas",
+"Notes",
+"Notizen",
+"Notas"
+],
+"guardando te": [
+"watching you",
+"mirándote",
+"en te regardant",
+"dir zuschauend",
+"observando você"
+],
+"da te": [
+"from you",
+"de ti",
+"de toi",
+"von dir",
+"de você"
+],
+"Dimentica": [
+"Forget",
+"Olvidar",
+"Oublier",
+"Vergessen",
+"Esquecer"
+],
+"Ancora nessuna lezione. Premi “Inizia” e fagli vedere come fai una cosa.": [
+"No lessons yet. Press “Start” and show it how you do something.",
+"Aún no hay lecciones. Pulsa “Empezar” y enséñale cómo haces algo.",
+"Pas encore de leçon. Appuie sur « Commencer » et montre-lui comment tu fais quelque chose.",
+"Noch keine Lektionen. Drück „Starten“ und zeig ihm, wie du etwas machst.",
+"Nenhuma lição ainda. Aperte “Começar” e mostre como você faz algo."
+],
+"Lezione dimenticata.": [
+"Lesson forgotten.",
+"Lección olvidada.",
+"Leçon oubliée.",
+"Lektion vergessen.",
+"Lição esquecida."
+],
+"Nessuna nota. Digli “ricordati che…” e la trovi qui.": [
+"No notes. Tell it “remember that…” and you'll find it here.",
+"No hay notas. Dile “recuerda que…” y la verás aquí.",
+"Aucune note. Dis-lui « souviens-toi que… » et tu la retrouveras ici.",
+"Keine Notizen. Sag „merk dir, dass…“ und du findest sie hier.",
+"Nenhuma nota. Diga “lembre que…” e ela aparece aqui."
+],
+"Ti guardo. Fai la tua cosa, poi premi il tuo tasto.": [
+"Watching you. Do your thing, then press your key.",
+"Te miro. Haz lo tuyo y luego pulsa tu tecla.",
+"Je te regarde. Fais ton truc, puis appuie sur ta touche.",
+"Ich schaue zu. Mach dein Ding und drück dann deine Taste.",
+"Estou olhando. Faça o que precisa e depois aperte sua tecla."
+],
+"Skill": [
+"Skills",
+"Skills",
+"Skills",
+"Skills",
+"Skills"
+],
+"Le skill insegnano a Skyglow un mestiere. Spegni quelle che non ti servono.": [
+"Skills teach Skyglow a craft. Turn off the ones you don't need.",
+"Las skills enseñan un oficio a Skyglow. Apaga las que no necesites.",
+"Les skills apprennent un métier à Skyglow. Désactive celles dont tu n'as pas besoin.",
+"Skills bringen Skyglow ein Handwerk bei. Schalte die aus, die du nicht brauchst.",
+"As skills ensinam um ofício ao Skyglow. Desligue as que você não precisa."
+],
+"Aggiungi le tue skill": [
+"Add your own skills",
+"Añade tus skills",
+"Ajoute tes skills",
+"Eigene Skills hinzufügen",
+"Adicione suas skills"
+],
+"Metti nella cartella una cartella con dentro SKILL.md. La usa quando nel comando nomini la skill o il suo argomento.": [
+"Put a folder with a SKILL.md inside into this folder. It's used when your command names the skill or its topic.",
+"Pon en la carpeta otra carpeta con un SKILL.md dentro. La usa cuando en el comando nombras la skill o su tema.",
+"Mets dans ce dossier un dossier contenant un SKILL.md. Elle sert quand ta commande nomme la skill ou son sujet.",
+"Leg in diesen Ordner einen Ordner mit einer SKILL.md. Sie wird benutzt, wenn dein Befehl den Skill oder sein Thema nennt.",
+"Coloque na pasta outra pasta com um SKILL.md dentro. Ela é usada quando o comando cita a skill ou o assunto dela."
+],
+"Apri la cartella": [
+"Open the folder",
+"Abrir la carpeta",
+"Ouvrir le dossier",
+"Ordner öffnen",
+"Abrir a pasta"
+],
+"Aggiorna": [
+"Refresh",
+"Actualizar",
+"Actualiser",
+"Aktualisieren",
+"Atualizar"
+],
+"tua": [
+"yours",
+"tuya",
+"à toi",
+"deins",
+"sua"
+],
+"Nessuna skill trovata.": [
+"No skills found.",
+"No se encontraron skills.",
+"Aucune skill trouvée.",
+"Keine Skills gefunden.",
+"Nenhuma skill encontrada."
+],
+"Skill aggiornate.": [
+"Skills refreshed.",
+"Skills actualizadas.",
+"Skills actualisées.",
+"Skills aktualisiert.",
+"Skills atualizadas."
+],
+"Collegamenti": [
+"Connections",
+"Conexiones",
+"Connexions",
+"Verbindungen",
+"Conexões"
+],
+"Le app che Skyglow sa usare per te.": [
+"The apps Skyglow can use for you.",
+"Las apps que Skyglow sabe usar por ti.",
+"Les apps que Skyglow sait utiliser pour toi.",
+"Die Apps, die Skyglow für dich bedienen kann.",
+"Os apps que o Skyglow sabe usar por você."
+],
+"Le tue sessioni di Claude Code": [
+"Your Claude Code sessions",
+"Tus sesiones de Claude Code",
+"Tes sessions Claude Code",
+"Deine Claude-Code-Sitzungen",
+"Suas sessões do Claude Code"
+],
+"Le ultime, dalla più recente. “Riapri” la apre in un terminale dove l’avevi lasciata.": [
+"The latest, newest first. “Reopen” opens it in a terminal where you left it.",
+"Las últimas, de la más reciente. “Reabrir” la abre en una terminal donde la dejaste.",
+"Les dernières, de la plus récente. « Rouvrir » l'ouvre dans un terminal là où tu l'avais laissée.",
+"Die letzten, die neueste zuerst. „Wieder öffnen“ öffnet sie im Terminal, wo du aufgehört hast.",
+"As últimas, da mais recente. “Reabrir” abre no terminal onde você parou."
+],
+"Riapri": [
+"Reopen",
+"Reabrir",
+"Rouvrir",
+"Wieder öffnen",
+"Reabrir"
+],
+"{0} fa": [
+"{0} ago",
+"hace {0}",
+"il y a {0}",
+"vor {0}",
+"há {0}"
+],
+"Nessuna sessione di Claude Code trovata su questo PC.": [
+"No Claude Code sessions found on this PC.",
+"No se encontraron sesiones de Claude Code en este PC.",
+"Aucune session Claude Code trouvée sur ce PC.",
+"Keine Claude-Code-Sitzungen auf diesem PC gefunden.",
+"Nenhuma sessão do Claude Code encontrada neste PC."
+],
+"La apro nel terminale.": [
+"Opening it in the terminal.",
+"La abro en la terminal.",
+"Je l'ouvre dans le terminal.",
+"Ich öffne sie im Terminal.",
+"Abrindo no terminal."
+],
+"Non sono riuscito ad aprirla.": [
+"I couldn't open it.",
+"No pude abrirla.",
+"Je n'ai pas réussi à l'ouvrir.",
+"Ich konnte sie nicht öffnen.",
+"Não consegui abrir."
+],
+"Collegato": [
+"Connected",
+"Conectado",
+"Connecté",
+"Verbunden",
+"Conectado"
+],
+"Pronto": [
+"Ready",
+"Listo",
+"Prêt",
+"Bereit",
+"Pronto"
+],
+"Non trovato": [
+"Not found",
+"No encontrado",
+"Introuvable",
+"Nicht gefunden",
+"Não encontrado"
+],
+"Da collegare": [
+"Not connected",
+"Por conectar",
+"À connecter",
+"Nicht verbunden",
+"A conectar"
+],
+"Usa il tuo piano Claude, niente costi in più.": [
+"Uses your Claude plan, no extra cost.",
+"Usa tu plan de Claude, sin costes extra.",
+"Utilise ton forfait Claude, sans frais en plus.",
+"Nutzt deinen Claude-Plan, keine Zusatzkosten.",
+"Usa seu plano Claude, sem custo extra."
+],
+"Lavora nei tuoi file, attraverso Claude.": [
+"Works in your files, through Claude.",
+"Trabaja en tus archivos, a través de Claude.",
+"Travaille dans tes fichiers, via Claude.",
+"Arbeitet in deinen Dateien, über Claude.",
+"Trabalha nos seus arquivos, pelo Claude."
+],
+"Sul tuo PC.": [
+"On your PC.",
+"En tu PC.",
+"Sur ton PC.",
+"Auf deinem PC.",
+"No seu PC."
+],
+"Vede le tue sessioni e le riapre dove le hai lasciate.": [
+"Sees your sessions and reopens them where you left them.",
+"Ve tus sesiones y las reabre donde las dejaste.",
+"Voit tes sessions et les rouvre là où tu les as laissées.",
+"Sieht deine Sitzungen und öffnet sie dort, wo du aufgehört hast.",
+"Vê suas sessões e reabre onde você parou."
+],
+"(senza titolo)": [
+"(untitled)",
+"(sin título)",
+"(sans titre)",
+"(ohne Titel)",
+"(sem título)"
+],
+"Voce": [
+"Voice",
+"Voz",
+"Voix",
+"Stimme",
+"Voz"
+],
+"Come ti risponde ad alta voce.": [
+"How it answers you out loud.",
+"Cómo te responde en voz alta.",
+"Comment il te répond à voix haute.",
+"Wie es dir laut antwortet.",
+"Como ele responde em voz alta."
+],
+"Quando parla": [
+"When it talks",
+"Cuándo habla",
+"Quand il parle",
+"Wann es spricht",
+"Quando fala"
+],
+"“Risponde” = solo quando ti risponde o ti fa una domanda.": [
+"“Answers” = only when it answers you or asks a question.",
+"“Responde” = solo cuando te responde o te hace una pregunta.",
+"« Répond » = seulement quand il te répond ou te pose une question.",
+"„Antwortet“ = nur wenn es dir antwortet oder eine Frage stellt.",
+"“Responde” = só quando responde ou faz uma pergunta."
+],
+"Risponde": [
+"Answers",
+"Responde",
+"Répond",
+"Antwortet",
+"Responde"
+],
+"Sempre": [
+"Always",
+"Siempre",
+"Toujours",
+"Immer",
+"Sempre"
+],
+"Mai": [
+"Never",
+"Nunca",
+"Jamais",
+"Nie",
+"Nunca"
+],
+"Da dove viene la voce": [
+"Where the voice comes from",
+"De dónde viene la voz",
+"D'où vient la voix",
+"Woher die Stimme kommt",
+"De onde vem a voz"
+],
+"Quella del PC funziona sempre, anche senza internet. ElevenLabs è più naturale e usa il tuo account.": [
+"The PC voice always works, even offline. ElevenLabs sounds more natural and uses your account.",
+"La del PC funciona siempre, incluso sin internet. ElevenLabs es más natural y usa tu cuenta.",
+"Celle du PC marche toujours, même sans internet. ElevenLabs est plus naturelle et utilise ton compte.",
+"Die PC-Stimme geht immer, auch offline. ElevenLabs klingt natürlicher und nutzt dein Konto.",
+"A do PC sempre funciona, mesmo sem internet. A ElevenLabs é mais natural e usa sua conta."
+],
+"Del PC": [
+"PC",
+"Del PC",
+"Du PC",
+"PC",
+"Do PC"
+],
+"La tua chiave": [
+"Your key",
+"Tu clave",
+"Ta clé",
+"Dein Schlüssel",
+"Sua chave"
+],
+"La trovi su elevenlabs.io, in Developers → API Keys. Resta solo su questo PC.": [
+"Find it on elevenlabs.io, under Developers → API Keys. It stays on this PC only.",
+"La encuentras en elevenlabs.io, en Developers → API Keys. Se queda solo en este PC.",
+"Tu la trouves sur elevenlabs.io, dans Developers → API Keys. Elle reste uniquement sur ce PC.",
+"Du findest ihn auf elevenlabs.io unter Developers → API Keys. Er bleibt nur auf diesem PC.",
+"Você encontra em elevenlabs.io, em Developers → API Keys. Fica só neste PC."
+],
+"Incolla la chiave": [
+"Paste the key",
+"Pega la clave",
+"Colle la clé",
+"Schlüssel einfügen",
+"Cole a chave"
+],
+"Salva": [
+"Save",
+"Guardar",
+"Enregistrer",
+"Speichern",
+"Salvar"
+],
+"Voci sul tuo PC": [
+"Voices on your PC",
+"Voces en tu PC",
+"Voix sur ton PC",
+"Stimmen auf deinem PC",
+"Vozes no seu PC"
+],
+"Carico le tue voci…": [
+"Loading your voices…",
+"Cargando tus voces…",
+"Je charge tes voix…",
+"Lade deine Stimmen…",
+"Carregando suas vozes…"
+],
+"Chiave salvata su questo PC. Per cambiarla incollane un’altra; per toglierla salva il campo vuoto.": [
+"Key saved on this PC. To change it paste another; to remove it save the field empty.",
+"Clave guardada en este PC. Para cambiarla pega otra; para quitarla guarda el campo vacío.",
+"Clé enregistrée sur ce PC. Pour la changer colles-en une autre ; pour la retirer enregistre le champ vide.",
+"Schlüssel auf diesem PC gespeichert. Zum Ändern einen anderen einfügen, zum Entfernen das Feld leer speichern.",
+"Chave salva neste PC. Para trocar, cole outra; para remover, salve o campo vazio."
+],
+"Incolla la tua chiave per vedere le tue voci. Finché manca, parla con la voce del PC.": [
+"Paste your key to see your voices. Until then it talks with the PC voice.",
+"Pega tu clave para ver tus voces. Mientras falte, habla con la voz del PC.",
+"Colle ta clé pour voir tes voix. En attendant, il parle avec la voix du PC.",
+"Füge deinen Schlüssel ein, um deine Stimmen zu sehen. Bis dahin spricht es mit der PC-Stimme.",
+"Cole sua chave para ver suas vozes. Enquanto isso, ele fala com a voz do PC."
+],
+"Intanto parla con la voce del PC.": [
+"Meanwhile it talks with the PC voice.",
+"Mientras tanto habla con la voz del PC.",
+"En attendant il parle avec la voix du PC.",
+"Solange spricht es mit der PC-Stimme.",
+"Enquanto isso fala com a voz do PC."
+],
+"La chiave non va bene": [
+"The key doesn't work",
+"La clave no es válida",
+"La clé ne fonctionne pas",
+"Der Schlüssel funktioniert nicht",
+"A chave não funciona"
+],
+"ElevenLabs non risponde": [
+"ElevenLabs isn't responding",
+"ElevenLabs no responde",
+"ElevenLabs ne répond pas",
+"ElevenLabs antwortet nicht",
+"A ElevenLabs não responde"
+],
+"Ascolta {0}": [
+"Listen to {0}",
+"Escuchar a {0}",
+"Écouter {0}",
+"{0} anhören",
+"Ouvir {0}"
+],
+"Ciao, sono {0}, con la voce di {1}.": [
+"Hi, I'm {0}, with {1}'s voice.",
+"Hola, soy {0}, con la voz de {1}.",
+"Salut, je suis {0}, avec la voix de {1}.",
+"Hallo, ich bin {0}, mit der Stimme von {1}.",
+"Oi, eu sou {0}, com a voz de {1}."
+],
+"Nel tuo account non ci sono voci.": [
+"There are no voices in your account.",
+"No hay voces en tu cuenta.",
+"Il n'y a pas de voix dans ton compte.",
+"In deinem Konto gibt es keine Stimmen.",
+"Não há vozes na sua conta."
+],
+"Chiave salvata.": [
+"Key saved.",
+"Clave guardada.",
+"Clé enregistrée.",
+"Schlüssel gespeichert.",
+"Chave salva."
+],
+"Chiave tolta: parla con la voce del PC.": [
+"Key removed: it talks with the PC voice.",
+"Clave quitada: habla con la voz del PC.",
+"Clé retirée : il parle avec la voix du PC.",
+"Schlüssel entfernt: es spricht mit der PC-Stimme.",
+"Chave removida: fala com a voz do PC."
+],
+"Ciao, sono {0}. Questa è la mia voce.": [
+"Hi, I'm {0}. This is my voice.",
+"Hola, soy {0}. Esta es mi voz.",
+"Salut, je suis {0}. Voici ma voix.",
+"Hallo, ich bin {0}. Das ist meine Stimme.",
+"Oi, eu sou {0}. Esta é a minha voz."
+],
+"calma": [
+"calm",
+"tranquila",
+"calme",
+"ruhig",
+"calma"
+],
+"leggera": [
+"light",
+"ligera",
+"légère",
+"leicht",
+"leve"
+],
+"dolce": [
+"sweet",
+"dulce",
+"douce",
+"sanft",
+"doce"
+],
+"squillante": [
+"bright",
+"vibrante",
+"éclatante",
+"hell",
+"vibrante"
+],
+"calda": [
+"warm",
+"cálida",
+"chaude",
+"warm",
+"quente"
+],
+"profonda": [
+"deep",
+"profunda",
+"profonde",
+"tief",
+"profunda"
+],
+"tranquilla": [
+"relaxed",
+"serena",
+"posée",
+"gelassen",
+"serena"
+],
+"chiara": [
+"clear",
+"clara",
+"claire",
+"klar",
+"clara"
+],
+"veloce": [
+"quick",
+"rápida",
+"rapide",
+"schnell",
+"rápida"
+],
+"decisa": [
+"firm",
+"firme",
+"assurée",
+"bestimmt",
+"firme"
+],
+"Impostazioni": [
+"Settings",
+"Ajustes",
+"Réglages",
+"Einstellungen",
+"Configurações"
+],
+"PARLARE": [
+"TALKING",
+"HABLAR",
+"PARLER",
+"SPRECHEN",
+"FALAR"
+],
+"Tasto per parlare": [
+"Talk key",
+"Tecla para hablar",
+"Touche pour parler",
+"Sprechtaste",
+"Tecla para falar"
+],
+"Premi una volta e ti ascolta. Ripremi e smette. Tienilo premuto per parlare finché lo tieni.": [
+"Press once and it listens. Press again and it stops. Or hold it down to talk while you hold it.",
+"Pulsa una vez y te escucha. Vuelve a pulsar y para. O mantenla pulsada para hablar mientras la tengas.",
+"Appuie une fois et il t'écoute. Réappuie et il s'arrête. Ou maintiens-la pour parler tant que tu la tiens.",
+"Einmal drücken und es hört zu. Nochmal drücken und es stoppt. Oder gedrückt halten, um zu sprechen, solange du hältst.",
+"Aperte uma vez e ele escuta. Aperte de novo e ele para. Ou segure para falar enquanto segura."
+],
+"Cambia": [
+"Change",
+"Cambiar",
+"Changer",
+"Ändern",
+"Mudar"
+],
+"Come lo chiami": [
+"What you call it",
+"Cómo lo llamas",
+"Comment tu l'appelles",
+"Wie du es nennst",
+"Como você o chama"
+],
+"Il nome del ciclope.": [
+"The cyclops's name.",
+"El nombre del cíclope.",
+"Le nom du cyclope.",
+"Der Name des Zyklopen.",
+"O nome do ciclope."
+],
+"Turbo per le cose semplici (più veloce), Normale per i lavori di precisione.": [
+"Turbo for simple things (faster), Normal for precise work.",
+"Turbo para cosas sencillas (más rápido), Normal para trabajos de precisión.",
+"Turbo pour les choses simples (plus rapide), Normal pour le travail précis.",
+"Turbo für einfache Dinge (schneller), Normal für präzise Arbeit.",
+"Turbo para coisas simples (mais rápido), Normal para trabalhos de precisão."
+],
+"Lingua": [
+"Language",
+"Idioma",
+"Langue",
+"Sprache",
+"Idioma"
+],
+"La lingua dell'app, delle risposte e della voce.": [
+"The language of the app, the answers and the voice.",
+"El idioma de la app, de las respuestas y de la voz.",
+"La langue de l'app, des réponses et de la voix.",
+"Die Sprache der App, der Antworten und der Stimme.",
+"O idioma do app, das respostas e da voz."
+],
+"SICUREZZA": [
+"SAFETY",
+"SEGURIDAD",
+"SÉCURITÉ",
+"SICHERHEIT",
+"SEGURANÇA"
+],
+"Chiede prima di": [
+"It asks before",
+"Pregunta antes de",
+"Il demande avant de",
+"Es fragt vor dem",
+"Pergunta antes de"
+],
+"Mandare messaggi, cancellare, pagare, chiudere senza salvare. Esc due volte ferma tutto.": [
+"Sending messages, deleting, paying, closing without saving. Esc twice stops everything.",
+"Enviar mensajes, borrar, pagar, cerrar sin guardar. Esc dos veces lo para todo.",
+"Envoyer des messages, supprimer, payer, fermer sans enregistrer. Esc deux fois arrête tout.",
+"Senden, Löschen, Bezahlen, Schließen ohne Speichern. Zweimal Esc stoppt alles.",
+"Enviar mensagens, apagar, pagar, fechar sem salvar. Esc duas vezes para tudo."
+],
+"Sempre attivo": [
+"Always on",
+"Siempre activo",
+"Toujours actif",
+"Immer an",
+"Sempre ativo"
+],
+"Protezione dai testi ingannevoli": [
+"Protection from deceptive text",
+"Protección contra textos engañosos",
+"Protection contre les textes trompeurs",
+"Schutz vor täuschenden Texten",
+"Proteção contra textos enganosos"
+],
+"Se una pagina o un messaggio gli dà ordini, non li esegue: si ferma e chiede a te.": [
+"If a page or a message gives it orders, it doesn't follow them: it stops and asks you.",
+"Si una página o un mensaje le da órdenes, no las cumple: se detiene y te pregunta.",
+"Si une page ou un message lui donne des ordres, il ne les suit pas : il s'arrête et te demande.",
+"Wenn eine Seite oder Nachricht ihm Befehle gibt, führt es sie nicht aus: es hält an und fragt dich.",
+"Se uma página ou mensagem der ordens, ele não obedece: para e pergunta a você."
+],
+"Sempre attiva": [
+"Always on",
+"Siempre activa",
+"Toujours active",
+"Immer an",
+"Sempre ativa"
+],
+"LA BARRA SULLO SCHERMO": [
+"THE BAR ON SCREEN",
+"LA BARRA EN PANTALLA",
+"LA BARRE À L'ÉCRAN",
+"DIE LEISTE AM BILDSCHIRM",
+"A BARRA NA TELA"
+],
+"Grandezza del ciclope": [
+"Cyclops size",
+"Tamaño del cíclope",
+"Taille du cyclope",
+"Größe des Zyklopen",
+"Tamanho do ciclope"
+],
+"Piccolo": [
+"Small",
+"Pequeño",
+"Petit",
+"Klein",
+"Pequeno"
+],
+"Medio": [
+"Medium",
+"Mediano",
+"Moyen",
+"Mittel",
+"Médio"
+],
+"Grande": [
+"Large",
+"Grande",
+"Grand",
+"Groß",
+"Grande"
+],
+"Quando finisce un lavoro": [
+"When a job is done",
+"Cuando termina un trabajo",
+"Quand un travail est fini",
+"Wenn eine Aufgabe fertig ist",
+"Quando termina um trabalho"
+],
+"Sotto la freccia compare “Fatto”, oppure lo dice.": [
+"“Done” appears under the arrow, or it says it.",
+"Debajo de la flecha aparece “Hecho”, o lo dice.",
+"« Fait » apparaît sous la flèche, ou il le dit.",
+"Unter dem Pfeil erscheint „Fertig“, oder es sagt es.",
+"Aparece “Feito” embaixo da seta, ou ele fala."
+],
+"Scritta": [
+"Text",
+"Texto",
+"Texte",
+"Text",
+"Texto"
+],
+"Tutte e due": [
+"Both",
+"Ambos",
+"Les deux",
+"Beides",
+"Os dois"
+],
+"ALTRO": [
+"OTHER",
+"OTROS",
+"AUTRE",
+"SONSTIGES",
+"OUTROS"
+],
+"Primo avvio": [
+"First start",
+"Primer inicio",
+"Premier lancement",
+"Erster Start",
+"Primeiro uso"
+],
+"Rivedi la presentazione e cambia nome o tasto.": [
+"See the intro again and change name or key.",
+"Vuelve a ver la presentación y cambia nombre o tecla.",
+"Revois la présentation et change le nom ou la touche.",
+"Sieh dir die Einführung nochmal an und ändere Name oder Taste.",
+"Veja a apresentação de novo e mude nome ou tecla."
+],
+"Rivedi": [
+"Replay",
+"Ver otra vez",
+"Revoir",
+"Ansehen",
+"Rever"
+],
+"Spegni Skyglow": [
+"Turn off Skyglow",
+"Apagar Skyglow",
+"Éteindre Skyglow",
+"Skyglow beenden",
+"Desligar o Skyglow"
+],
+"Si chiude tutto. Per riaccenderlo usa Skyglow sul desktop.": [
+"Everything closes. To turn it back on use Skyglow on the desktop.",
+"Se cierra todo. Para volver a encenderlo usa Skyglow en el escritorio.",
+"Tout se ferme. Pour le rallumer, utilise Skyglow sur le bureau.",
+"Alles wird geschlossen. Zum Neustart nutze Skyglow auf dem Desktop.",
+"Tudo fecha. Para ligar de novo use o Skyglow na área de trabalho."
+],
+"Spegni": [
+"Turn off",
+"Apagar",
+"Éteindre",
+"Beenden",
+"Desligar"
+],
+"← Indietro": [
+"← Back",
+"← Atrás",
+"← Retour",
+"← Zurück",
+"← Voltar"
+],
+"Sopra": [
+"Top",
+"Arriba",
+"En haut",
+"Oben",
+"Em cima"
+],
+"Sotto": [
+"Bottom",
+"Abajo",
+"En bas",
+"Unten",
+"Embaixo"
+],
+"Sinistra": [
+"Left",
+"Izquierda",
+"Gauche",
+"Links",
+"Esquerda"
+],
+"Destra": [
+"Right",
+"Derecha",
+"Droite",
+"Rechts",
+"Direita"
+],
+"Ctrl destro": [
+"Right Ctrl",
+"Ctrl derecho",
+"Ctrl droit",
+"Strg rechts",
+"Ctrl direito"
+],
+"Alt destro": [
+"Right Alt",
+"Alt derecho",
+"Alt droit",
+"Alt rechts",
+"Alt direito"
+],
+"Shift destro": [
+"Right Shift",
+"Shift derecho",
+"Maj droit",
+"Umschalt rechts",
+"Shift direito"
+],
+"Ctrl sinistro": [
+"Left Ctrl",
+"Ctrl izquierdo",
+"Ctrl gauche",
+"Strg links",
+"Ctrl esquerdo"
+],
+"Spazio": [
+"Space",
+"Espacio",
+"Espace",
+"Leertaste",
+"Espaço"
+],
+"Bloc Maiusc": [
+"Caps Lock",
+"Bloq Mayús",
+"Verr Maj",
+"Feststell",
+"Caps Lock"
+],
+"Pausa": [
+"Pause",
+"Pausa",
+"Pause",
+"Pause",
+"Pause"
+],
+"Bloc Scorr": [
+"Scroll Lock",
+"Bloq Despl",
+"Arrêt défil",
+"Rollen",
+"Scroll Lock"
+],
+"Premi un tasto…": [
+"Press a key…",
+"Pulsa una tecla…",
+"Appuie sur une touche…",
+"Drück eine Taste…",
+"Aperte uma tecla…"
+],
+"Quel tasto no, provane un altro": [
+"Not that key, try another",
+"Esa tecla no, prueba otra",
+"Pas cette touche, essaie une autre",
+"Diese Taste nicht, probier eine andere",
+"Essa tecla não, tente outra"
+],
+"Quel tasto no": [
+"Not that key",
+"Esa tecla no",
+"Pas cette touche",
+"Diese Taste nicht",
+"Essa tecla não"
+],
+"Ora parli con {0}.": [
+"Now you talk with {0}.",
+"Ahora hablas con {0}.",
+"Maintenant tu parles avec {0}.",
+"Jetzt sprichst du mit {0}.",
+"Agora você fala com {0}."
+],
+"Ora si chiama {0}.": [
+"Now it's called {0}.",
+"Ahora se llama {0}.",
+"Maintenant il s'appelle {0}.",
+"Jetzt heißt es {0}.",
+"Agora ele se chama {0}."
+],
+"Skyglow è spento.": [
+"Skyglow is off.",
+"Skyglow está apagado.",
+"Skyglow est éteint.",
+"Skyglow ist aus.",
+"O Skyglow está desligado."
+],
+"{0} è pronto.": [
+"{0} is ready.",
+"{0} está listo.",
+"{0} est prêt.",
+"{0} ist bereit.",
+"{0} está pronto."
+],
+"Collegato a Claude": [
+"Connected to Claude",
+"Conectado a Claude",
+"Connecté à Claude",
+"Mit Claude verbunden",
+"Conectado ao Claude"
+],
+"Non collegato": [
+"Not connected",
+"No conectado",
+"Non connecté",
+"Nicht verbunden",
+"Não conectado"
+],
+"ora": [
+"now",
+"ahora",
+"maintenant",
+"jetzt",
+"agora"
+],
+"{0} min": [
+"{0} min",
+"{0} min",
+"{0} min",
+"{0} Min.",
+"{0} min"
+],
+"{0} h": [
+"{0} h",
+"{0} h",
+"{0} h",
+"{0} Std.",
+"{0} h"
+],
+"{0} g": [
+"{0} d",
+"{0} d",
+"{0} j",
+"{0} T.",
+"{0} d"
+],
+"OGGI": [
+"TODAY",
+"HOY",
+"AUJOURD'HUI",
+"HEUTE",
+"HOJE"
+],
+"IERI": [
+"YESTERDAY",
+"AYER",
+"HIER",
+"GESTERN",
+"ONTEM"
+],
+"Fatto": [
+"Done",
+"Hecho",
+"Fait",
+"Fertig",
+"Feito"
+],
+"Non riuscito": [
+"Failed",
+"Fallido",
+"Échoué",
+"Fehlgeschlagen",
+"Falhou"
+],
+"Fermato": [
+"Stopped",
+"Detenido",
+"Arrêté",
+"Gestoppt",
+"Parado"
+],
+"si azzera adesso": [
+"resets now",
+"se reinicia ahora",
+"se réinitialise maintenant",
+"wird jetzt zurückgesetzt",
+"zera agora"
+],
+"si azzera tra {0}": [
+"resets in {0}",
+"se reinicia en {0}",
+"se réinitialise dans {0}",
+"wird in {0} zurückgesetzt",
+"zera em {0}"
+],
+"si azzera {0}": [
+"resets {0}",
+"se reinicia el {0}",
+"se réinitialise {0}",
+"wird {0} zurückgesetzt",
+"zera {0}"
+],
+"{0} alle {1}": [
+"{0} at {1}",
+"{0} a las {1}",
+"{0} à {1}",
+"{0} um {1}",
+"{0} às {1}"
+],
+"ti resta del piano Claude per queste 5 ore": [
+"of your Claude plan left for these 5 hours",
+"de tu plan de Claude te queda para estas 5 horas",
+"de ton forfait Claude te reste pour ces 5 heures",
+"deines Claude-Plans bleibt für diese 5 Stunden",
+"do seu plano Claude resta nestas 5 horas"
+],
+"Questa settimana ti resta <b>{0}%</b>": [
+"This week you have <b>{0}%</b> left",
+"Esta semana te queda un <b>{0}%</b>",
+"Cette semaine il te reste <b>{0}%</b>",
+"Diese Woche bleiben dir <b>{0}%</b>",
+"Nesta semana resta <b>{0}%</b>"
+],
+"Oggi Skyglow ha usato <b>{0}</b> token": [
+"Today Skyglow used <b>{0}</b> tokens",
+"Hoy Skyglow ha usado <b>{0}</b> tokens",
+"Aujourd'hui Skyglow a utilisé <b>{0}</b> tokens",
+"Heute hat Skyglow <b>{0}</b> Tokens verbraucht",
+"Hoje o Skyglow usou <b>{0}</b> tokens"
+],
+"Piano: {0}% (5 ore)": [
+"Plan: {0}% (5 hours)",
+"Plan: {0}% (5 horas)",
+"Forfait : {0}% (5 heures)",
+"Plan: {0}% (5 Std.)",
+"Plano: {0}% (5 horas)"
+],
+"{0} token": [
+"{0} tokens",
+"{0} tokens",
+"{0} tokens",
+"{0} Tokens",
+"{0} tokens"
+],
+"{0} mln": [
+"{0}M",
+"{0} M",
+"{0} M",
+"{0} Mio.",
+"{0} mi"
+],
+"Ancora niente. Premi il tuo tasto e chiedigli qualcosa.": [
+"Nothing yet. Press your key and ask it something.",
+"Todavía nada. Pulsa tu tecla y pídele algo.",
+"Rien pour l'instant. Appuie sur ta touche et demande-lui quelque chose.",
+"Noch nichts. Drück deine Taste und frag es etwas.",
+"Nada ainda. Aperte sua tecla e peça algo."
+],
+"Qui trovi tutto quello che gli chiedi.": [
+"Everything you ask shows up here.",
+"Aquí encontrarás todo lo que le pidas.",
+"Tu retrouves ici tout ce que tu lui demandes.",
+"Hier findest du alles, worum du es bittest.",
+"Aqui aparece tudo o que você pedir."
+],
+"Non ci sono riuscito": [
+"I didn't manage",
+"No lo conseguí",
+"Je n'y suis pas arrivé",
+"Hat nicht geklappt",
+"Não consegui"
+],
+"Ok": [
+"Ok",
+"Ok",
+"Ok",
+"Ok",
+"Ok"
+],
+"Sto lavorando": [
+"Working",
+"Trabajando",
+"Je travaille",
+"Ich arbeite",
+"Trabalhando"
+],
+"Aspetto te": [
+"Waiting for you",
+"Te espero",
+"Je t'attends",
+"Ich warte auf dich",
+"Esperando você"
+],
+"Serve il tuo sì": [
+"I need your yes",
+"Necesito tu sí",
+"J'ai besoin de ton oui",
+"Ich brauche dein Ja",
+"Preciso do seu sim"
+],
+"Ti ascolto": [
+"Listening",
+"Te escucho",
+"Je t'écoute",
+"Ich höre zu",
+"Estou ouvindo"
+],
+"Correggimi pure.": [
+"Feel free to correct me.",
+"Corrígeme si hace falta.",
+"Corrige-moi si besoin.",
+"Korrigier mich ruhig.",
+"Pode me corrigir."
+],
+"Fermato.": [
+"Stopped.",
+"Detenido.",
+"Arrêté.",
+"Gestoppt.",
+"Parado."
+],
+"Ciao!": [
+"Hi!",
+"¡Hola!",
+"Salut !",
+"Hallo!",
+"Oi!"
+],
+"Sono il tuo aiutante sul PC. Mi parli, e io faccio le cose per te mentre guardi.": [
+"I'm your helper on the PC. You talk to me, and I do things for you while you watch.",
+"Soy tu ayudante en el PC. Me hablas y hago las cosas por ti mientras miras.",
+"Je suis ton assistant sur le PC. Tu me parles, et je fais les choses pour toi pendant que tu regardes.",
+"Ich bin dein Helfer am PC. Du sprichst mit mir, und ich erledige Dinge für dich, während du zuschaust.",
+"Sou seu ajudante no PC. Você fala comigo e eu faço as coisas enquanto você assiste."
+],
+"Iniziamo": [
+"Let's start",
+"Empecemos",
+"C'est parti",
+"Los geht's",
+"Vamos começar"
+],
+"Come mi chiami?": [
+"What will you call me?",
+"¿Cómo me llamas?",
+"Comment tu m'appelles ?",
+"Wie nennst du mich?",
+"Como vai me chamar?"
+],
+"Scegline uno o scrivi il nome che vuoi. Puoi cambiarlo quando vuoi.": [
+"Pick one or type any name you like. You can change it anytime.",
+"Elige uno o escribe el nombre que quieras. Puedes cambiarlo cuando quieras.",
+"Choisis-en un ou écris le nom que tu veux. Tu peux le changer quand tu veux.",
+"Wähl einen oder schreib einen beliebigen Namen. Du kannst ihn jederzeit ändern.",
+"Escolha um ou escreva o nome que quiser. Dá para mudar quando quiser."
+],
+"Oppure scrivi un nome": [
+"Or type a name",
+"O escribe un nombre",
+"Ou écris un nom",
+"Oder schreib einen Namen",
+"Ou escreva um nome"
+],
+"Ciao, sono <b>{0}</b>.": [
+"Hi, I'm <b>{0}</b>.",
+"Hola, soy <b>{0}</b>.",
+"Salut, je suis <b>{0}</b>.",
+"Hallo, ich bin <b>{0}</b>.",
+"Oi, eu sou <b>{0}</b>."
+],
+"Va bene": [
+"Sounds good",
+"Vale",
+"D'accord",
+"Passt",
+"Beleza"
+],
+"Collega Claude": [
+"Connect Claude",
+"Conecta Claude",
+"Connecte Claude",
+"Claude verbinden",
+"Conecte o Claude"
+],
+"Uso il tuo account Claude, quindi niente costi in più.": [
+"I use your Claude account, so no extra cost.",
+"Uso tu cuenta de Claude, así que sin costes extra.",
+"J'utilise ton compte Claude, donc pas de frais en plus.",
+"Ich nutze dein Claude-Konto, also keine Zusatzkosten.",
+"Uso sua conta Claude, então sem custo extra."
+],
+"Controllo…": [
+"Checking…",
+"Comprobando…",
+"Je vérifie…",
+"Prüfe…",
+"Verificando…"
+],
+"Fammi sentire la tua voce": [
+"Let me hear your voice",
+"Déjame oír tu voz",
+"Fais-moi entendre ta voix",
+"Lass mich deine Stimme hören",
+"Me deixe ouvir sua voz"
+],
+"Che lingua parli? Poi di’ una frase qualsiasi.": [
+"Which language do you speak? Then say any sentence.",
+"¿Qué idioma hablas? Luego di cualquier frase.",
+"Quelle langue parles-tu ? Puis dis une phrase.",
+"Welche Sprache sprichst du? Dann sag irgendeinen Satz.",
+"Que idioma você fala? Depois diga uma frase qualquer."
+],
+"Prova il microfono": [
+"Test the microphone",
+"Prueba el micrófono",
+"Teste le micro",
+"Mikrofon testen",
+"Teste o microfone"
+],
+"Avanti": [
+"Next",
+"Siguiente",
+"Suivant",
+"Weiter",
+"Avançar"
+],
+"Scegli il tuo tasto": [
+"Choose your key",
+"Elige tu tecla",
+"Choisis ta touche",
+"Wähl deine Taste",
+"Escolha sua tecla"
+],
+"Lo premi una volta e {0} ti ascolta. Lo ripremi e smette.": [
+"Press it once and {0} listens. Press it again and it stops.",
+"La pulsas una vez y {0} te escucha. La vuelves a pulsar y para.",
+"Tu appuies une fois et {0} t'écoute. Tu réappuies et il s'arrête.",
+"Einmal drücken und {0} hört zu. Nochmal drücken und es stoppt.",
+"Aperte uma vez e {0} escuta. Aperte de novo e ele para."
+],
+"Premi sulla tastiera il tasto che vuoi usare. Consigliato: Ctrl destro o F9.": [
+"Press the key you want to use on your keyboard. Suggested: Right Ctrl or F9.",
+"Pulsa en el teclado la tecla que quieras usar. Recomendado: Ctrl derecho o F9.",
+"Appuie sur la touche que tu veux utiliser. Conseillé : Ctrl droit ou F9.",
+"Drück die Taste, die du benutzen willst. Empfohlen: Strg rechts oder F9.",
+"Aperte no teclado a tecla que quer usar. Recomendado: Ctrl direito ou F9."
+],
+"Premi e parla": [
+"Press and talk",
+"Pulsa y habla",
+"Appuie et parle",
+"Drücken und sprechen",
+"Aperte e fale"
+],
+"Premi {0} e dimmi cosa fare, come a un amico.": [
+"Press {0} and tell me what to do, like you'd tell a friend.",
+"Pulsa {0} y dime qué hacer, como a un amigo.",
+"Appuie sur {0} et dis-moi quoi faire, comme à un ami.",
+"Drück {0} und sag mir, was ich tun soll, wie einem Freund.",
+"Aperte {0} e me diga o que fazer, como a um amigo."
+],
+"Io lavoro, tu guardi": [
+"I work, you watch",
+"Yo trabajo, tú miras",
+"Je travaille, tu regardes",
+"Ich arbeite, du schaust zu",
+"Eu trabalho, você assiste"
+],
+"Vedi la mia freccia muoversi sul tuo schermo. Puoi sempre interrompermi.": [
+"You see my arrow move on your screen. You can always stop me.",
+"Ves mi flecha moverse por tu pantalla. Siempre puedes interrumpirme.",
+"Tu vois ma flèche bouger sur ton écran. Tu peux toujours m'interrompre.",
+"Du siehst meinen Pfeil über den Bildschirm gehen. Du kannst mich jederzeit unterbrechen.",
+"Você vê minha seta se mexer na tela. Pode sempre me interromper."
+],
+"Prima chiedo": [
+"I ask first",
+"Primero pregunto",
+"Je demande d'abord",
+"Ich frage zuerst",
+"Primeiro eu pergunto"
+],
+"Prima di mandare, cancellare o pagare ti chiedo sempre. Esc due volte ferma tutto.": [
+"Before sending, deleting or paying I always ask you. Esc twice stops everything.",
+"Antes de enviar, borrar o pagar siempre te pregunto. Esc dos veces lo para todo.",
+"Avant d'envoyer, supprimer ou payer, je te demande toujours. Esc deux fois arrête tout.",
+"Bevor ich sende, lösche oder bezahle, frage ich immer. Zweimal Esc stoppt alles.",
+"Antes de enviar, apagar ou pagar eu sempre pergunto. Esc duas vezes para tudo."
+],
+"Ho capito": [
+"Got it",
+"Entendido",
+"Compris",
+"Verstanden",
+"Entendi"
+],
+"Salta": [
+"Skip",
+"Saltar",
+"Passer",
+"Überspringen",
+"Pular"
+],
+"Proviamo!": [
+"Let's try!",
+"¡Probemos!",
+"Essayons !",
+"Probieren wir's!",
+"Vamos testar!"
+],
+"Premi {0} e di’: “{1}”. Oppure premi il bottone.": [
+"Press {0} and say: “{1}”. Or press the button.",
+"Pulsa {0} y di: “{1}”. O pulsa el botón.",
+"Appuie sur {0} et dis : « {1} ». Ou appuie sur le bouton.",
+"Drück {0} und sag: „{1}“. Oder drück den Knopf.",
+"Aperte {0} e diga: “{1}”. Ou aperte o botão."
+],
+"apri Google": [
+"open Google",
+"abre Google",
+"ouvre Google",
+"öffne Google",
+"abra o Google"
+],
+"Fai la prova": [
+"Try it",
+"Haz la prueba",
+"Faire l'essai",
+"Ausprobieren",
+"Fazer o teste"
+],
+"Entra senza provare": [
+"Go in without trying",
+"Entrar sin probar",
+"Entrer sans essayer",
+"Ohne Test hinein",
+"Entrar sem testar"
+],
+"Non trovo Claude sul PC": [
+"I can't find Claude on the PC",
+"No encuentro Claude en el PC",
+"Je ne trouve pas Claude sur le PC",
+"Ich finde Claude nicht auf dem PC",
+"Não encontro o Claude no PC"
+],
+"Riprova": [
+"Try again",
+"Reintentar",
+"Réessayer",
+"Nochmal",
+"Tentar de novo"
+],
+"Installa Claude Code e accedi col tuo account Claude, poi premi Riprova. Non vedo mai la tua password.": [
+"Install Claude Code and sign in with your Claude account, then press Try again. I never see your password.",
+"Instala Claude Code e inicia sesión con tu cuenta de Claude, luego pulsa Reintentar. Nunca veo tu contraseña.",
+"Installe Claude Code et connecte-toi avec ton compte Claude, puis appuie sur Réessayer. Je ne vois jamais ton mot de passe.",
+"Installiere Claude Code und melde dich mit deinem Claude-Konto an, dann drück Nochmal. Dein Passwort sehe ich nie.",
+"Instale o Claude Code e entre com sua conta Claude, depois aperte Tentar de novo. Nunca vejo sua senha."
+],
+"Ti ascolto…": [
+"Listening…",
+"Te escucho…",
+"Je t'écoute…",
+"Ich höre zu…",
+"Estou ouvindo…"
+],
+"Ti sento bene — Avanti": [
+"I hear you fine — Next",
+"Te oigo bien — Siguiente",
+"Je t'entends bien — Suivant",
+"Ich höre dich gut — Weiter",
+"Estou te ouvindo bem — Avançar"
+],
+"Non ti sento, riprova": [
+"I can't hear you, try again",
+"No te oigo, inténtalo de nuevo",
+"Je ne t'entends pas, réessaie",
+"Ich höre dich nicht, versuch's nochmal",
+"Não estou te ouvindo, tente de novo"
+],
+"Fatto! Sei pronto.": [
+"Done! You're all set.",
+"¡Hecho! Ya estás listo.",
+"C'est fait ! Tu es prêt.",
+"Fertig! Du bist startklar.",
+"Feito! Está tudo pronto."
+],
+"Entra": [
+"Go in",
+"Entrar",
+"Entrer",
+"Los",
+"Entrar"
+],
+"Non ci sono riuscito. Riprova o entra.": [
+"I didn't manage. Try again or go in.",
+"No lo conseguí. Reintenta o entra.",
+"Je n'y suis pas arrivé. Réessaie ou entre.",
+"Hat nicht geklappt. Versuch's nochmal oder geh rein.",
+"Não consegui. Tente de novo ou entre."
+],
+"Home": [
+"Home",
+"Inicio",
+"Accueil",
+"Start",
+"Início"
+],
+"Ci penso…": [
+"Thinking…",
+"Lo pienso…",
+"Je réfléchis…",
+"Ich denke nach…",
+"Pensando…"
+],
+"Sto lavorando…": [
+"Working…",
+"Trabajando…",
+"Je travaille…",
+"Ich arbeite…",
+"Trabalhando…"
+],
+"Ops, riprovo": [
+"Oops, retrying",
+"Uy, lo reintento",
+"Oups, je réessaie",
+"Hoppla, nochmal",
+"Opa, tentando de novo"
+],
+"Ops": [
+"Oops",
+"Uy",
+"Oups",
+"Hoppla",
+"Opa"
+],
+"Leggo lo schermo…": [
+"Reading the screen…",
+"Leo la pantalla…",
+"Je lis l'écran…",
+"Ich lese den Bildschirm…",
+"Lendo a tela…"
+],
+"Imparo…": [
+"Learning…",
+"Aprendo…",
+"J'apprends…",
+"Ich lerne…",
+"Aprendendo…"
+],
+"{0} si sveglia…": [
+"{0} is waking up…",
+"{0} se está despertando…",
+"{0} se réveille…",
+"{0} wacht auf…",
+"{0} está acordando…"
+],
+"Problema all'avvio: {0}": [
+"Problem at startup: {0}",
+"Problema al arrancar: {0}",
+"Problème au démarrage : {0}",
+"Problem beim Start: {0}",
+"Problema ao iniciar: {0}"
+],
+"Pronto. Premi {0} e parla.": [
+"Ready. Press {0} and talk.",
+"Listo. Pulsa {0} y habla.",
+"Prêt. Appuie sur {0} et parle.",
+"Bereit. Drück {0} und sprich.",
+"Pronto. Aperte {0} e fale."
+],
+"Non riesco a usare il microfono.": [
+"I can't use the microphone.",
+"No puedo usar el micrófono.",
+"Je n'arrive pas à utiliser le micro.",
+"Ich kann das Mikrofon nicht benutzen.",
+"Não consigo usar o microfone."
+],
+"Ti ascolto...": [
+"Listening...",
+"Te escucho...",
+"Je t'écoute...",
+"Ich höre zu...",
+"Estou ouvindo..."
+],
+"Non ho sentito niente.": [
+"I didn't hear anything.",
+"No he oído nada.",
+"Je n'ai rien entendu.",
+"Ich habe nichts gehört.",
+"Não ouvi nada."
+],
+"Sto ancora finendo la cosa di prima, riprova tra un attimo.": [
+"I'm still finishing the last thing, try again in a moment.",
+"Todavía estoy terminando lo anterior, inténtalo en un momento.",
+"Je finis encore la chose d'avant, réessaie dans un instant.",
+"Ich bin noch mit dem Letzten beschäftigt, versuch's gleich nochmal.",
+"Ainda estou terminando a coisa anterior, tente daqui a pouco."
+],
+"Errore: {0}": [
+"Error: {0}",
+"Error: {0}",
+"Erreur : {0}",
+"Fehler: {0}",
+"Erro: {0}"
+],
+"Fatto.": [
+"Done.",
+"Hecho.",
+"Fait.",
+"Fertig.",
+"Feito."
+],
+"Fatto: {0}": [
+"Done: {0}",
+"Hecho: {0}",
+"Fait : {0}",
+"Fertig: {0}",
+"Feito: {0}"
+],
+"Non ci sono riuscito: {0}": [
+"I didn't manage: {0}",
+"No lo conseguí: {0}",
+"Je n'y suis pas arrivé : {0}",
+"Hat nicht geklappt: {0}",
+"Não consegui: {0}"
+],
+"Lo script tocca file o chiude documenti. Procedo?": [
+"The script touches files or closes documents. Go ahead?",
+"El script toca archivos o cierra documentos. ¿Sigo?",
+"Le script touche des fichiers ou ferme des documents. Je continue ?",
+"Das Skript ändert Dateien oder schließt Dokumente. Soll ich?",
+"O script mexe em arquivos ou fecha documentos. Continuo?"
+],
+"Sullo schermo c'è un testo che dà ordini a un'AI: “{0}”. Continuo comunque?": [
+"There's text on screen giving orders to an AI: “{0}”. Continue anyway?",
+"En la pantalla hay un texto que da órdenes a una IA: “{0}”. ¿Sigo de todos modos?",
+"Il y a un texte à l'écran qui donne des ordres à une IA : “{0}”. Je continue quand même ?",
+"Auf dem Bildschirm steht ein Text, der einer KI Befehle gibt: “{0}”. Trotzdem weitermachen?",
+"Tem um texto na tela dando ordens a uma IA: “{0}”. Continuo mesmo assim?"
+],
+" Mi fermo qui: ho fatto {0} giri. Dimmi se continuo.": [
+" I'll stop here: I did {0} rounds. Tell me if I should go on.",
+" Me detengo aquí: hice {0} rondas. Dime si sigo.",
+" Je m'arrête ici : j'ai fait {0} tours. Dis-moi si je continue.",
+" Ich höre hier auf: {0} Runden gemacht. Sag mir, ob ich weitermachen soll.",
+" Paro aqui: fiz {0} rodadas. Diga se continuo."
+],
+"Ti sto gia' guardando: quando hai finito di' \"fatto\".": [
+"I'm already watching you: when you're done say \"done\".",
+"Ya te estoy mirando: cuando termines di \"hecho\".",
+"Je te regarde déjà : quand tu as fini dis \"fini\".",
+"Ich schaue schon zu: wenn du fertig bist, sag \"fertig\".",
+"Já estou olhando: quando terminar diga \"pronto\"."
+],
+"Ti guardo lavorare. Quando hai finito, tieni premuto il tasto e di' \"fatto\".": [
+"Watching you work. When you're done, hold the key and say \"done\".",
+"Te miro trabajar. Cuando termines, mantén la tecla y di \"hecho\".",
+"Je te regarde travailler. Quand tu as fini, maintiens la touche et dis \"fini\".",
+"Ich schaue dir zu. Wenn du fertig bist, halt die Taste gedrückt und sag \"fertig\".",
+"Estou vendo você trabalhar. Quando terminar, segure a tecla e diga \"pronto\"."
+],
+"Guardo e ascolto il video. Quando hai finito, tieni premuto il tasto e di' \"fatto\".": [
+"Watching and listening to the video. When you're done, hold the key and say \"done\".",
+"Miro y escucho el vídeo. Cuando termines, mantén la tecla y di \"hecho\".",
+"Je regarde et j'écoute la vidéo. Quand tu as fini, maintiens la touche et dis \"fini\".",
+"Ich schaue und höre das Video. Wenn du fertig bist, halt die Taste gedrückt und sag \"fertig\".",
+"Assistindo e ouvindo o vídeo. Quando terminar, segure a tecla e diga \"pronto\"."
+],
+"Ho visto. Mi scrivo la lezione e ti avviso.": [
+"Got it. I'll write down the lesson and let you know.",
+"Visto. Me apunto la lección y te aviso.",
+"Vu. Je note la leçon et je te préviens.",
+"Gesehen. Ich schreibe die Lektion auf und sag dir Bescheid.",
+"Vi. Vou anotar a lição e te aviso."
+],
+"fermato": [
+"stopped",
+"detenido",
+"arrêté",
+"gestoppt",
+"parado"
+],
+"non vedo lo schermo": [
+"I can't see the screen",
+"no veo la pantalla",
+"je ne vois pas l'écran",
+"ich sehe den Bildschirm nicht",
+"não vejo a tela"
+],
+"non trovo l'app \"{0}\"": [
+"I can't find the app \"{0}\"",
+"no encuentro la app \"{0}\"",
+"je ne trouve pas l'app \"{0}\"",
+"ich finde die App \"{0}\" nicht",
+"não encontro o app \"{0}\""
+],
+"Figma non e' collegato su questo PC": [
+"Figma isn't connected on this PC",
+"Figma no está conectado en este PC",
+"Figma n'est pas connecté sur ce PC",
+"Figma ist auf diesem PC nicht verbunden",
+"O Figma não está conectado neste PC"
+],
+"mi serve il link del video": [
+"I need the video link",
+"necesito el enlace del vídeo",
+"il me faut le lien de la vidéo",
+"ich brauche den Link zum Video",
+"preciso do link do vídeo"
+],
+"non stavo guardando niente": [
+"I wasn't watching anything",
+"no estaba mirando nada",
+"je ne regardais rien",
+"ich habe nichts beobachtet",
+"eu não estava olhando nada"
+],
+"I collegamenti del tuo Claude Code, con il loro stato vero. Per aggiungerne uno, collegalo in Claude, nei Connettori.": [
+"Your Claude Code connections, with their real status. To add one, connect it in Claude, under Connectors.",
+"Las conexiones de tu Claude Code, con su estado real. Para añadir una, conéctala en Claude, en Conectores.",
+"Les connexions de ton Claude Code, avec leur vrai statut. Pour en ajouter une, connecte-la dans Claude, dans Connecteurs.",
+"Die Verbindungen deines Claude Code, mit ihrem echten Status. Um eine hinzuzufügen, verbinde sie in Claude unter Konnektoren.",
+"As conexões do seu Claude Code, com o status real. Para adicionar uma, conecte no Claude, em Conectores."
+],
+"Le skill del tuo Claude Code, più quelle di Skyglow. Ne usa una quando nel comando dici il suo nome. Spegni quelle che non ti servono.": [
+"Your Claude Code skills, plus Skyglow's own. It uses one when your command says its name. Turn off the ones you don't need.",
+"Las skills de tu Claude Code, más las de Skyglow. Usa una cuando en el comando dices su nombre. Apaga las que no necesites.",
+"Les skills de ton Claude Code, plus celles de Skyglow. Il en utilise une quand ta commande dit son nom. Désactive celles dont tu n'as pas besoin.",
+"Die Skills deines Claude Code, plus die von Skyglow. Es nutzt einen, wenn dein Befehl seinen Namen nennt. Schalte die aus, die du nicht brauchst.",
+"As skills do seu Claude Code, mais as do Skyglow. Ele usa uma quando o comando diz o nome dela. Desligue as que não precisa."
+],
+"Sono nella cartella delle skill di Claude Code: una cartella per skill, con dentro SKILL.md. Valgono sia per Claude Code sia per Skyglow.": [
+"They live in Claude Code's skills folder: one folder per skill, with a SKILL.md inside. They work for both Claude Code and Skyglow.",
+"Están en la carpeta de skills de Claude Code: una carpeta por skill, con un SKILL.md dentro. Sirven para Claude Code y para Skyglow.",
+"Elles sont dans le dossier des skills de Claude Code : un dossier par skill, avec un SKILL.md dedans. Elles servent à Claude Code et à Skyglow.",
+"Sie liegen im Skills-Ordner von Claude Code: ein Ordner pro Skill, mit einer SKILL.md darin. Sie gelten für Claude Code und für Skyglow.",
+"Ficam na pasta de skills do Claude Code: uma pasta por skill, com um SKILL.md dentro. Valem para o Claude Code e para o Skyglow."
+],
+"account": [
+"account",
+"cuenta",
+"compte",
+"Konto",
+"conta"
+],
+"Controllo i collegamenti…": [
+"Checking connections…",
+"Comprobando conexiones…",
+"Je vérifie les connexions…",
+"Prüfe Verbindungen…",
+"Verificando conexões…"
+],
+"Da autorizzare": [
+"Needs sign-in",
+"Por autorizar",
+"À autoriser",
+"Anmeldung nötig",
+"A autorizar"
+],
+"Non controllato": [
+"Not checked",
+"No comprobado",
+"Non vérifié",
+"Nicht geprüft",
+"Não verificado"
+],
+"Non va": [
+"Not working",
+"No funciona",
+"Ne marche pas",
+"Geht nicht",
+"Não funciona"
+],
+"Dal tuo account Claude": [
+"From your Claude account",
+"De tu cuenta de Claude",
+"De ton compte Claude",
+"Aus deinem Claude-Konto",
+"Da sua conta Claude"
+],
+"Plugin di Claude Code": [
+"Claude Code plugin",
+"Plugin de Claude Code",
+"Plugin Claude Code",
+"Claude-Code-Plugin",
+"Plugin do Claude Code"
+],
+"Configurato sul PC": [
+"Set up on the PC",
+"Configurado en el PC",
+"Configuré sur le PC",
+"Auf dem PC eingerichtet",
+"Configurado no PC"
+],
+"App sul tuo PC.": [
+"App on your PC.",
+"App en tu PC.",
+"App sur ton PC.",
+"App auf deinem PC.",
+"App no seu PC."
+],
+"Non riesco a leggere i collegamenti di Claude Code.": [
+"I can't read Claude Code's connections.",
+"No puedo leer las conexiones de Claude Code.",
+"Je n'arrive pas à lire les connexions de Claude Code.",
+"Ich kann die Verbindungen von Claude Code nicht lesen.",
+"Não consigo ler as conexões do Claude Code."
+],
+"Come ti ascolta": [
+"How it listens",
+"Cómo te escucha",
+"Comment il t'écoute",
+"Wie es zuhört",
+"Como ele escuta"
+],
+"“Premi il tasto” = un comando alla volta. “Sempre” = premi una volta e ti ascolta di continuo, finché non lo ripremi.": [
+"“Press the key” = one command at a time. “Always” = press once and it keeps listening until you press again.",
+"“Pulsa la tecla” = un comando cada vez. “Siempre” = pulsa una vez y te escucha sin parar hasta que vuelvas a pulsar.",
+"« Appuie sur la touche » = une commande à la fois. « Toujours » = appuie une fois et il t'écoute en continu jusqu'à ce que tu réappuies.",
+"„Taste drücken“ = ein Befehl nach dem anderen. „Immer“ = einmal drücken und es hört ständig zu, bis du nochmal drückst.",
+"“Aperte a tecla” = um comando por vez. “Sempre” = aperte uma vez e ele escuta sem parar até você apertar de novo."
+],
+"Premi il tasto": [
+"Press the key",
+"Pulsa la tecla",
+"Appuie sur la touche",
+"Taste drücken",
+"Aperte a tecla"
+],
+"Ti ascolto sempre. Ripremi il tasto per smettere.": [
+"Always listening. Press the key again to stop.",
+"Te escucho siempre. Vuelve a pulsar la tecla para parar.",
+"Je t'écoute en continu. Réappuie sur la touche pour arrêter.",
+"Ich höre jetzt immer zu. Drück die Taste nochmal zum Beenden.",
+"Estou sempre ouvindo. Aperte a tecla de novo para parar."
+],
+"Smetto di ascoltare.": [
+"I stopped listening.",
+"Dejo de escuchar.",
+"J'arrête d'écouter.",
+"Ich höre nicht mehr zu.",
+"Parei de ouvir."
+],
+"Apro {0}": [
+"Opening {0}",
+"Abro {0}",
+"J'ouvre {0}",
+"Ich öffne {0}",
+"Abrindo {0}"
+],
+"Cerco \"{0}\" su YouTube": [
+"Searching YouTube for \"{0}\"",
+"Busco \"{0}\" en YouTube",
+"Je cherche \"{0}\" sur YouTube",
+"Ich suche \"{0}\" auf YouTube",
+"Procurando \"{0}\" no YouTube"
+],
+"Cerco \"{0}\" su Google": [
+"Searching Google for \"{0}\"",
+"Busco \"{0}\" en Google",
+"Je cherche \"{0}\" sur Google",
+"Ich suche \"{0}\" auf Google",
+"Procurando \"{0}\" no Google"
+],
+"Scrivo: {0}": [
+"Typing: {0}",
+"Escribo: {0}",
+"J'écris : {0}",
+"Ich schreibe: {0}",
+"Escrevendo: {0}"
+],
+"Lo sto guardando…": [
+"Watching it…",
+"Lo estoy viendo…",
+"Je le regarde…",
+"Ich schaue es mir an…",
+"Estou assistindo…"
+],
+"Incolla un link che inizia con http.": [
+"Paste a link that starts with http.",
+"Pega un enlace que empiece por http.",
+"Colle un lien qui commence par http.",
+"Füge einen Link ein, der mit http beginnt.",
+"Cole um link que comece com http."
+],
+"Non sono riuscito a guardarlo.": [
+"I couldn't watch it.",
+"No pude verlo.",
+"Je n'ai pas pu le regarder.",
+"Ich konnte es mir nicht ansehen.",
+"Não consegui assistir."
+],
+"Guardo il video…": [
+"Watching the video…",
+"Veo el vídeo…",
+"Je regarde la vidéo…",
+"Ich schaue das Video an…",
+"Assistindo ao vídeo…"
+],
+"Le skill del tuo Claude Code. Spegni quelle che non ti servono.": [
+"Your Claude Code skills. Turn off the ones you don't need.",
+"Las skills de tu Claude Code. Apaga las que no necesites.",
+"Les skills de ton Claude Code. Désactive celles dont tu n'as pas besoin.",
+"Die Skills deines Claude Code. Schalte die aus, die du nicht brauchst.",
+"As skills do seu Claude Code. Desligue as que não precisa."
+],
+"Come si attiva una skill": [
+"How to use a skill",
+"Cómo activar una skill",
+"Comment activer une skill",
+"So aktivierst du einen Skill",
+"Como ativar uma skill"
+],
+"Di' il suo nome nel comando, in qualsiasi lingua. Esempio: “Usa la skill pdf e riassumimi questo file”.": [
+"Say its name in your command, in any language. Example: “Use the pdf skill and summarize this file”.",
+"Di su nombre en el comando, en cualquier idioma. Ejemplo: “Usa la skill pdf y resúmeme este archivo”.",
+"Dis son nom dans ta commande, dans n'importe quelle langue. Exemple : « Utilise la skill pdf et résume ce fichier ».",
+"Sag seinen Namen im Befehl, in jeder Sprache. Beispiel: „Nutze den Skill pdf und fass diese Datei zusammen“.",
+"Diga o nome dela no comando, em qualquer idioma. Exemplo: “Use a skill pdf e resuma este arquivo”."
+],
+"La voce non è pronta: il modello non si è scaricato. Controlla internet e riavvia Skyglow.": [
+"Speech isn't ready: the model didn't download. Check your internet and restart Skyglow.",
+"La voz no está lista: el modelo no se descargó. Revisa internet y reinicia Skyglow.",
+"La voix n'est pas prête : le modèle ne s'est pas téléchargé. Vérifie internet et redémarre Skyglow.",
+"Die Sprache ist nicht bereit: das Modell wurde nicht geladen. Prüfe das Internet und starte Skyglow neu.",
+"A voz não está pronta: o modelo não foi baixado. Verifique a internet e reinicie o Skyglow."
+],
+"Il microfono non manda suono. In Windows: Impostazioni > Sistema > Audio > Input, scegli il microfono giusto.": [
+"The microphone sends no sound. In Windows: Settings > System > Sound > Input, pick the right microphone.",
+"El micrófono no envía sonido. En Windows: Configuración > Sistema > Sonido > Entrada, elige el micrófono correcto.",
+"Le micro n'envoie aucun son. Dans Windows : Paramètres > Système > Son > Entrée, choisis le bon micro.",
+"Das Mikrofon liefert keinen Ton. In Windows: Einstellungen > System > Sound > Eingabe, wähle das richtige Mikrofon.",
+"O microfone não envia som. No Windows: Configurações > Sistema > Som > Entrada, escolha o microfone certo."
+],
+"Microfono": [
+"Microphone",
+"Micrófono",
+"Micro",
+"Mikrofon",
+"Microfone"
+],
+"Quello che usa per sentirti.": [
+"The one it uses to hear you.",
+"El que usa para oírte.",
+"Celui qu'il utilise pour t'entendre.",
+"Das, mit dem es dich hört.",
+"O que ele usa para te ouvir."
+],
+"Predefinito di Windows": [
+"Windows default",
+"Predeterminado de Windows",
+"Par défaut de Windows",
+"Windows-Standard",
+"Padrão do Windows"
+],
+"Microfono cambiato.": [
+"Microphone changed.",
+"Micrófono cambiado.",
+"Micro changé.",
+"Mikrofon geändert.",
+"Microfone alterado."
+],
+"Se non ti sento, scegli un altro microfono qui sopra.": [
+"If I can't hear you, pick another microphone above.",
+"Si no te oigo, elige otro micrófono arriba.",
+"Si je ne t'entends pas, choisis un autre micro au-dessus.",
+"Wenn ich dich nicht höre, wähle oben ein anderes Mikrofon.",
+"Se eu não te ouvir, escolha outro microfone acima."
+]
+}
